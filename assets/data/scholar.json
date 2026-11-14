@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-13",
-  "citations": 137,
+  "updated": "2026-11-14",
+  "citations": 138,
   "h_index": 4,
   "i10_index": 4,
   "cites_per_year": {
@@ -9,7 +9,7 @@
     "2023": 17,
     "2024": 21,
     "2025": 27,
-    "2026": 61
+    "2026": 62
   },
   "articles": [
     {
@@ -49,6 +49,11 @@
     },
     {
       "title": "Sailing forward: A review of contrasts and synergies between racing and robotic sailing",
+      "cites": 1,
+      "year": ""
+    },
+    {
+      "title": "Dynamic Modeling, Parameter Identification and Numerical Analysis of Flexible Cables in Flexibly Connected Dual-AUV Systems",
       "cites": 1,
       "year": ""
     },
