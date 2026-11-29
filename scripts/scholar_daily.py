@@ -145,7 +145,9 @@ def main():
     run([GIT, "-C", REPO, "add", "assets/data/scholar.json"])
     date = datetime.date.today().isoformat()
     run([GIT, "commit", "-q", "-m", f"scholar: daily stats update {date}"])
-    # cross-border direct pushes fail often; alternate direct and proxy
+    # push failures come in two flavours: flaky cross-border network
+    # (alternate direct/proxy) and a diverged remote from another
+    # session (pull --rebase before retrying; abort on conflict)
     for attempt in range(6):
         cmd = [GIT, "-C", REPO]
         if attempt % 2 == 1:
@@ -154,6 +156,11 @@ def main():
         if r.returncode == 0:
             log(f"pushed {date}")
             return
+        p = run([GIT, "-C", REPO, "-c", "http.proxy=http://127.0.0.1:7890",
+                 "pull", "--rebase", "origin", "master"])
+        if p.returncode != 0:
+            run([GIT, "-C", REPO, "rebase", "--abort"])
+            log("rebase conflicted; aborting, will retry raw push")
         time.sleep(15)
     log("push failed after retries")
     sys.exit(1)
