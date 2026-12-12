@@ -7,11 +7,10 @@
   <meta name="description" content="安洋开发的开源工具：InkFerry 雁书电子书转换与传书、Monitor Plus 额度与算力监控、Digitizer Plus 图表数据提取、flight-fare 航班全价核验与证据整理。" />
   <link rel="icon" type="image/x-icon" href="/images/favicon.ico?v=20261031-sail-v1" />
   <link rel="icon" type="image/svg+xml" href="/images/favicon.svg?v=20261031-sail-v1" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/css/cyber.css?v=20261103-dolphin-v1" />
   <link rel="stylesheet" href="/assets/css/mobile.css?v=20261101-buttons-v1" media="screen and (max-width: 1024px)" />
+  <link rel="stylesheet" href="/assets/css/lab.css?v=20261212" />
+  <link rel="stylesheet" href="/assets/css/refine.css?v=20261212" />
 </head>
 <body>
   <a class="skip" href="#main">跳到主要内容 / Skip to main content</a>
@@ -41,59 +40,101 @@
   <main id="main" tabindex="-1" class="wrap" style="padding-bottom:3rem">
     <header class="page-head reveal in" style="border-bottom:none;margin-bottom:1.5rem;padding-bottom:0">
       <p class="page-kicker">Lab // 开源工具</p>
-      <h1 class="section-title">LAB / 开源工具</h1>
-      <p class="section-lead">记录科研与日常工作中开发的开源工具，代码和使用说明见 <a href="https://github.com/anyang1991?tab=repositories" target="_blank" rel="noopener noreferrer">github.com/anyang1991</a>。</p>
+      <h1 class="section-title">开源工具 / Lab</h1>
+      <p class="section-lead" style="margin-bottom:0">记录科研与日常工作中开发的开源工具，代码和使用说明见 <a href="https://github.com/anyang1991?tab=repositories" target="_blank" rel="noopener noreferrer">github.com/anyang1991</a>。</p>
     </header>
 
-    <section>
-      <article class="pub holo-card reveal in">
-        <a class="pub-link" href="https://github.com/anyang1991/inkferry" target="_blank" rel="noopener noreferrer">
-          <div class="pub-venue">Windows · Android · TXT / MOBI / EPUB · Wi-Fi</div>
-          <h3>InkFerry 雁书 — 电子书转换与传书</h3>
-          <div class="pub-excerpt">
-            <p class="pub-zh">将中文 TXT 排版并转换为 MOBI / EPUB，自动识别章节、生成可跳转目录，也可导入现有电子书。Windows 和 Android 均可独立完成转换，通过同一 Wi-Fi 向 Kindle 传书，无需登录亚马逊账号。</p>
-            <p class="pub-en">Turn Chinese TXT files into MOBI or EPUB ebooks with automatic chapter detection and a navigable table of contents, or import existing ebooks. Run independently on Windows or Android and transfer books to Kindle over the same Wi-Fi network, with no Amazon login required.</p>
+    <section class="tool-grid" aria-label="Open-source tools">
+      <article class="tool-card reveal in">
+        <div class="tool-card__link">
+          <div class="tool-card__top">
+            <span class="tool-card__id">Tool 01</span>
+            <span class="tool-card__badge">Windows · Android</span>
           </div>
-          <span class="pub-more">查看仓库 / View repository →</span>
-        </a>
+          <div class="tool-card__media">
+            <a href="/images/lab/inkferry.png" target="_blank" rel="noopener" title="查看原图">
+              <img src="/images/lab/inkferry.png" alt="InkFerry 在本机运行的选稿与电子书转换界面" width="1100" height="634" decoding="async" />
+            </a>
+          </div>
+          <p class="tool-card__caption">本机运行 · 选稿与格式转换</p>
+          <h3 class="tool-card__title"><a href="https://github.com/anyang1991/inkferry" target="_blank" rel="noopener noreferrer">InkFerry 雁书 — 电子书转换与传书</a></h3>
+          <p class="tool-card__meta">TXT / MOBI / EPUB · Wi-Fi transfer</p>
+          <div class="tool-card__desc">
+            <p class="tool-card__zh">将中文 TXT 排成带章节目录的 EPUB 或 MOBI，在电脑或手机上通过同一 Wi-Fi 直接传到 Kindle。</p>
+            <p class="tool-card__en">Turn Chinese text into EPUB or MOBI books with a linked table of contents. Send books to Kindle over local Wi-Fi without an Amazon account.</p>
+          </div>
+          <a class="tool-card__cta" href="https://github.com/anyang1991/inkferry" target="_blank" rel="noopener noreferrer">查看仓库 / View repository →</a>
+        </div>
       </article>
 
-      <article class="pub holo-card reveal in">
-        <a class="pub-link" href="https://github.com/anyang1991/monitor_plus" target="_blank" rel="noopener noreferrer">
-          <div class="pub-venue">Windows · Tauri 2 · Vue 3 · Rust · Python Agent</div>
-          <h3>Monitor Plus — 额度与算力监控</h3>
-          <div class="pub-excerpt">
-            <p class="pub-zh">悬浮窗集中展示 GLM / Codex 额度用量、重置倒计时和多台服务器 CPU / GPU 状态，支持置顶拖动与折叠，把核心运行指标固定在桌面旁边。</p>
-            <p class="pub-en">The floating window shows GLM and Codex quota usage, reset countdowns and CPU or GPU status from multiple servers. It can stay on top, be dragged, and collapse for a compact desktop view.</p>
+      <article class="tool-card reveal in">
+        <div class="tool-card__link">
+          <div class="tool-card__top">
+            <span class="tool-card__id">Tool 02</span>
+            <span class="tool-card__badge">Tauri 2 · Rust</span>
           </div>
-          <span class="pub-more">查看仓库 / View repository →</span>
-        </a>
+          <div class="tool-card__media tool-card__media--pair">
+            <a href="/images/lab/monitor-expanded.png" target="_blank" rel="noopener" title="查看展开面板原图">
+              <img src="/images/lab/monitor-expanded.png" alt="Monitor Plus 展开面板，显示额度和重置时间" width="776" height="1216" decoding="async" />
+            </a>
+            <a href="/images/lab/monitor-compact.png" target="_blank" rel="noopener" title="查看折叠小窗原图">
+              <img src="/images/lab/monitor-compact.png" alt="Monitor Plus 折叠小窗，显示额度、重置倒计时和服务器状态" width="818" height="256" decoding="async" />
+            </a>
+          </div>
+          <p class="tool-card__caption">展开面板与折叠小窗 · 仓库演示数据</p>
+          <h3 class="tool-card__title"><a href="https://github.com/anyang1991/monitor_plus" target="_blank" rel="noopener noreferrer">Monitor Plus — 额度与算力监控</a></h3>
+          <p class="tool-card__meta">Floating desktop · GLM / Codex</p>
+          <div class="tool-card__desc">
+            <p class="tool-card__zh">悬浮窗聚合 GLM / Codex 额度、重置倒计时和多台服务器 CPU / GPU 状态，可置顶、拖动与折叠，让关键指标贴在桌面一侧。</p>
+            <p class="tool-card__en">Keep GLM and Codex quotas, reset timers and server CPU and GPU usage in view with a floating desktop monitor.</p>
+          </div>
+          <a class="tool-card__cta" href="https://github.com/anyang1991/monitor_plus" target="_blank" rel="noopener noreferrer">查看仓库 / View repository →</a>
+        </div>
       </article>
 
-      <article class="pub holo-card reveal in">
-        <a class="pub-link" href="https://github.com/anyang1991/Digitizer_Plus" target="_blank" rel="noopener noreferrer">
-          <div class="pub-venue">Tauri 2 · Rust · React · TypeScript</div>
-          <h3>Digitizer Plus — 图表数据提取工具</h3>
-          <div class="pub-excerpt">
-            <p class="pub-zh">从论文配图或扫描图像标定已知坐标并沿曲线取点，导出 CSV；覆盖线性、对数、极坐标与三元相图，换算结果实时显示，处理过程全部在本机。</p>
-            <p class="pub-en">Calibrate chart images, pick points along curves, and export CSV for analysis. Linear, logarithmic, polar and ternary axes are supported, with live conversion and fully local processing.</p>
+      <article class="tool-card reveal in">
+        <div class="tool-card__link">
+          <div class="tool-card__top">
+            <span class="tool-card__id">Tool 03</span>
+            <span class="tool-card__badge">Local processing</span>
           </div>
-          <span class="pub-more">查看仓库 / View repository →</span>
-        </a>
+          <div class="tool-card__media">
+            <a href="/images/lab/digitizer-plus.png" target="_blank" rel="noopener" title="查看原图">
+              <img src="/images/lab/digitizer-plus.png" alt="Digitizer Plus 对翼帆升力系数曲线完成坐标标定并提取 18 个点" width="1240" height="799" decoding="async" />
+            </a>
+          </div>
+          <p class="tool-card__caption">翼帆升力系数取点 · <a href="/files/APOR-2022-1.pdf#page=7" target="_blank" rel="noopener">APOR 2022 图 12 ↗</a> · 18 个点</p>
+          <h3 class="tool-card__title"><a href="https://github.com/anyang1991/Digitizer_Plus" target="_blank" rel="noopener noreferrer">Digitizer Plus — 图表数据提取工具</a></h3>
+          <p class="tool-card__meta">Linear · Log · Polar · Ternary</p>
+          <div class="tool-card__desc">
+            <p class="tool-card__zh">标定图像坐标后沿曲线取点，实时换算并导出 CSV；覆盖线性、对数、极坐标与三元相图，处理过程全部在本机完成。</p>
+            <p class="tool-card__en">Calibrate axes, trace curves and export data as CSV. All processing stays on your device.</p>
+          </div>
+          <a class="tool-card__cta" href="https://github.com/anyang1991/Digitizer_Plus" target="_blank" rel="noopener noreferrer">查看仓库 / View repository →</a>
+        </div>
       </article>
 
-      <article class="pub holo-card reveal in">
-        <a class="pub-link" href="https://github.com/anyang1991/flight-fare" target="_blank" rel="noopener noreferrer">
-          <div class="pub-venue">Agent Skill · Browser automation · Fare evidence</div>
-          <h3>flight-fare — 航班全价查询与证据整理</h3>
-          <div class="pub-excerpt">
-            <p class="pub-zh">按航班号、日期和航段查询航司官网，核验全价经济舱的页面明示价格；保存原始截图和结构化证据，供报销比价追溯，可配合浏览器 AI agent 使用。</p>
-            <p class="pub-en">Given a specific flight number, date and route, agents verify full-fare economy prices on airline websites. Original screenshots and structured evidence support traceable reimbursement comparisons.</p>
+      <article class="tool-card reveal in">
+        <div class="tool-card__link">
+          <div class="tool-card__top">
+            <span class="tool-card__id">Tool 04</span>
+            <span class="tool-card__badge">Agent Skill</span>
           </div>
-          <span class="pub-more">查看仓库 / View repository →</span>
-        </a>
+          <div class="tool-card__media">
+            <a href="/images/lab/flight-ca1501.png" target="_blank" rel="noopener" title="查看原图">
+              <img src="/images/lab/flight-ca1501.png" alt="国航官网 CA1501 全价经济舱查询结果，航班日期为 2026 年 10 月 22 日" width="800" height="513" decoding="async" />
+            </a>
+          </div>
+          <p class="tool-card__caption">仓库实测原图 · 国航 CA1501 · 2026-10-22</p>
+          <h3 class="tool-card__title"><a href="https://github.com/anyang1991/flight-fare" target="_blank" rel="noopener noreferrer">flight-fare — 航班全价查询与证据整理</a></h3>
+          <p class="tool-card__meta">Browser automation · Evidence</p>
+          <div class="tool-card__desc">
+            <p class="tool-card__zh">按航班号、日期与航段核验航司官网全价经济舱，留存原始截图和结构化证据，便于报销比价追溯。</p>
+            <p class="tool-card__en">Verify full-fare economy prices by flight, date and route, then preserve screenshots and structured evidence for traceable checks.</p>
+          </div>
+          <a class="tool-card__cta" href="https://github.com/anyang1991/flight-fare" target="_blank" rel="noopener noreferrer">查看仓库 / View repository →</a>
+        </div>
       </article>
-
     </section>
   </main>
 
@@ -103,6 +144,6 @@
       <span>SANYA · 18.3°N 109.5°E · IDSSE, CAS</span>
     </div>
   </footer>
-  <script src="/assets/js/cyber.js?v=20261031-responsive-v4"></script>
+  <script src="/assets/js/cyber.js?v=20261212"></script>
 </body>
 </html>

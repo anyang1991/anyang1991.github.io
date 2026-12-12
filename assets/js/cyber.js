@@ -106,49 +106,6 @@ window.__err = []; window.addEventListener("error", (e) => window.__err.push(Str
     if (!document.hidden) startGlow();
   });
 
-  // Typewriter headline
-  const tw = document.querySelector(".typewriter");
-  let typeTimer = 0;
-  const clearTypewriter = () => {
-    if (typeTimer) {
-      clearTimeout(typeTimer);
-      typeTimer = 0;
-    }
-  };
-  const completeTypewriter = () => {
-    clearTypewriter();
-    if (!tw) return;
-    tw.textContent = tw.getAttribute("data-text") || "";
-    tw.classList.add("done");
-  };
-  const startTypewriter = () => {
-    clearTypewriter();
-    if (!tw) return;
-    const full = tw.getAttribute("data-text") || "";
-    let i = 0;
-    tw.textContent = "";
-    tw.classList.remove("done");
-    const step = () => {
-      tw.textContent = full.slice(0, i);
-      i += 1;
-      if (i <= full.length) {
-        typeTimer = setTimeout(step, 28 + Math.random() * 36);
-      } else {
-        tw.classList.add("done");
-      }
-    };
-    typeTimer = setTimeout(step, 450);
-  };
-  const updateTypewriterMode = () => {
-    if (reducedMotion.matches) completeTypewriter();
-    else startTypewriter();
-  };
-  if (tw) {
-    if (reducedMotion.matches) completeTypewriter();
-    else startTypewriter();
-    watchMedia(reducedMotion, updateTypewriterMode);
-  }
-
   // Hero canvas — a night passage: stars, moon, sea, a sailboat underway
   const canvas = document.getElementById("hero-canvas");
   if (!canvas) return;

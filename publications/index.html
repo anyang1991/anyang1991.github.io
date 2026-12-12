@@ -7,12 +7,11 @@
   <meta name="description" content="Publications by Yang An on autonomous sailboats, marine robotics, and ocean engineering." />
   <link rel="icon" type="image/x-icon" href="/images/favicon.ico?v=20261031-sail-v1" />
   <link rel="icon" type="image/svg+xml" href="/images/favicon.svg?v=20261031-sail-v1" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/css/cyber.css?v=20261103-dolphin-v1" />
   <link rel="stylesheet" href="/assets/css/mobile.css?v=20261101-buttons-v1" media="screen and (max-width: 1024px)" />
   <link rel="stylesheet" href="/assets/css/publication-visuals.css?v=20261105-ga-v1" />
+  <link rel="stylesheet" href="/assets/css/refine.css?v=20261212" />
+  <link rel="stylesheet" href="/assets/css/research.css?v=20261212" />
 </head>
 <body>
   <a class="skip" href="#main">跳到主要内容 / Skip to main content</a>
@@ -43,195 +42,248 @@
     <header class="page-head reveal">
       <p class="page-kicker">Publications // 论文档案</p>
       <h1 class="section-title">论文 / Publications</h1>
-      <p class="section-lead" style="margin-bottom:1rem">点击条目查看长摘要与 PDF。也可在 <a href="https://scholar.google.com/citations?user=1vLLs6wAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> 查看完整资料。</p>
+
       <div class="pub-stats">
-        <span>Publications: <strong>11</strong></span>
+        <span><strong>11</strong> Publications</span>
         <span>Citations: <strong id="stat-cites">133</strong></span>
         <span>H-index: <strong id="stat-h">4</strong></span>
         <span>i10-index: <strong id="stat-i10">4</strong></span>
-        <span id="stats-note">Updated: <strong>2026-10-19</strong> (auto)</span>
+        <span id="stats-note">Updated: <strong>2026-10-19</strong></span>
+        <a href="https://scholar.google.com/citations?user=1vLLs6wAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
       </div>
     </header>
 
-    <section class="pub-group reveal">
+    <section class="pub-group">
       <h2>预印本 / Preprints</h2>
-      <article class="pub holo-card" data-scholar="coverage path planning for autonomous ">
-        <a class="pub-link" href="/publication/2026-coverage-path-planning/">
-          <figure class="pub-visual">
-            <img src="/images/graphical-abstracts/2026-coverage-path-planning-thumb.webp" alt="Graphical abstract: Adaptive sailboat coverage in changing oceans" width="768" height="512" loading="lazy" decoding="async">
-          </figure>
+      <article class="pub paper" data-scholar="coverage path planning for autonomous ">
+        <header>
           <div class="pub-venue">arXiv · 2026</div>
-          <h3>Coverage Path Planning for Autonomous Sailboats in Inhomogeneous and Time-Varying Oceans: A Spatiotemporal Optimization Approach</h3>
-          <p class="pub-cite"><b>Yang An</b>, Zhikang Ge, Taiyu Zhang, Jean-Baptiste RG Souppez, Gaofei Xu, and Zhengru Ren<sup>*</sup>. (2026). "Coverage Path Planning for Autonomous Sailboats in Inhomogeneous and Time-Varying Oceans: A Spatiotemporal Optimization Approach." <i>arXiv preprint</i> arXiv:2602.15901.</p>
-          <div class="pub-excerpt">
-            <p class="pub-zh">针对非均匀、时变风流场条件下无人帆船的区域覆盖路径规划问题，本文提出一种时空优化框架：在空间域引入拓扑形态约束以保持覆盖区域的紧凑性与连续性，在时间域采用预报感知的前瞻规划以应对环境演化及局部方向不可达，从而在传统往复扫掠策略难以适用的场景中生成可行且高效的覆盖路径。</p>
-            <p class="pub-en">This paper addresses coverage path planning (CPP) for autonomous sailboats in inhomogeneous and time-varying wind–current fields by proposing a spatiotemporal optimisation framework. Topology-based morphological constraints in the spatial domain promote compact and continuous coverage, while forecast-aware look-ahead planning in the temporal domain anticipates environmental evolution and partial directional inaccessibility, thereby generating feasible and efficient paths in scenarios where conventional boustrophedon sweeping is often inadequate.</p>
-          </div>
-          <span class="pub-more">查看长摘要 / Read more →</span>
+          <h3 lang="en"><a href="/publication/2026-coverage-path-planning/">Coverage Path Planning for Autonomous Sailboats in Inhomogeneous and Time-Varying Oceans: A Spatiotemporal Optimization Approach</a></h3>
+          <p class="authors"><b>Yang An</b>, Zhikang Ge, Taiyu Zhang, Jean-Baptiste RG Souppez, Gaofei Xu, and Zhengru Ren<sup>*</sup></p>
+        </header>
+        <a class="diagram" href="/images/graphical-abstracts/2026-coverage-path-planning.webp" target="_blank" rel="noopener">
+          <img src="/images/graphical-abstracts/2026-coverage-path-planning-thumb.webp" alt="Graphical abstract: Adaptive sailboat coverage in changing oceans" width="768" height="512" loading="lazy" decoding="async">
+          <span>放大图摘 / Full size ↗</span>
         </a>
-      </article>
-    </section>
+        <div class="findings">
+          <p>无人帆船航速的方向依赖性与风流场的时空变化可能使传统往复扫掠路径局部不可行。所提时空规划方法结合已覆盖区域的形态约束与气象预报，逐步选择航向并生成覆盖路径。仿真结果表明，该方法较往复扫掠基线提高了覆盖效率与路径可行性。</p>
+          <p lang="en">Direction-dependent sailing speeds and spatiotemporal variations in wind and currents can render segments of a fixed sweep infeasible. A spatiotemporal planner selects successive headings using weather forecasts and geometric constraints on the covered region. In simulations, it improved coverage efficiency and path feasibility over boustrophedon sweeps.</p>
+        </div>
+        <div class="paper-links">
+          <a href="/publication/2026-coverage-path-planning/">论文详情 / Details →</a>
+          <a href="/files/ARXIV-2026-1.pdf" target="_blank" rel="noopener">PDF ↗</a>
 
-    <section class="pub-group reveal">
-      <h2>期刊论文 / Journal Articles</h2>
-      <article class="pub holo-card" data-scholar="sailing forward: a review of contrasts">
-        <a class="pub-link" href="/publication/2026-sailing-forward-review/">
-          <figure class="pub-visual">
-            <img src="/images/graphical-abstracts/2026-sailing-forward-review-thumb.webp" alt="Graphical abstract: Racing and robotic sailing synergies" width="768" height="512" loading="lazy" decoding="async">
-          </figure>
-          <div class="pub-venue">Journal of Ocean Engineering and Science · 2026</div>
-          <h3>Sailing forward: A review of contrasts and synergies between racing and robotic sailing</h3>
-          <p class="pub-cite"><b>Yang An</b>, Jean-Baptiste RG Souppez, Zhikang Ge, Bo Peng, Mengwei Zhang, Gaofei Xu, and Zhengru Ren<sup>*</sup>. (2026). "Sailing forward: A review of contrasts and synergies between racing and robotic sailing." <i>Journal of Ocean Engineering and Science</i>. 11, 1700–1722.</p>
-          <div class="pub-excerpt">
-            <p class="pub-zh">竞技帆船与机器人帆船遵循相同的物理规律，却因目标取向与研究社群的分野而长期缺乏系统比较。本文沿部件性能、整船建模、运动控制与气象航路四级技术结构，采用五指标框架评估方法可迁移性，归纳二者的协同点、结构性分歧与共同挑战，为风力推进领域的交叉发展提供参照。</p>
-            <p class="pub-en">Although racing and robotic sailing are governed by the same physical principles, divergent objectives and research communities have long limited systematic comparison. This perspective review examines the two domains across four hierarchical dimensions—component performance, vessel modelling, motion control, and weather-aware routing—evaluates methodological transferability through a five-metric framework, and synthesises synergies, structural divergences, and shared challenges for the broader wind-propulsion community.</p>
-          </div>
-          <span class="pub-more">查看长摘要 / Read more →</span>
-        </a>
-      </article>
-      <article class="pub holo-card" data-scholar="estimating semi-stationary sea states ">
-        <a class="pub-link" href="/publication/2025-sea-state-estimation/">
-          <figure class="pub-visual">
-            <img src="/images/graphical-abstracts/2025-sea-state-estimation-thumb.webp" alt="Graphical abstract: Adaptive wavelet segmentation for sea-state estimation" width="768" height="512" loading="lazy" decoding="async">
-          </figure>
-          <div class="pub-venue">Ocean Engineering · 2026</div>
-          <h3>Estimating semi-stationary sea states through wavelet-based adaptive segmentation of ship motions</h3>
-          <p class="pub-cite">Taiyu Zhang, Can Ma, <b>Yang An</b>, and Zhengru Ren<sup>*</sup>. (2026). "Estimating semi-stationary sea states through wavelet-based adaptive segmentation of ship motions." <i>Ocean Engineering</i>. 350, 124030.</p>
-          <div class="pub-excerpt">
-            <p class="pub-zh">针对波浪浮标类比（WBA）在非平稳海况下因固定时间窗平稳假设所引入的谱估计误差，本文定义半平稳海况，并提出基于小波的自适应分段算法，用以识别船舶运动响应中的海况转折点，抑制病态反演中的扰动放大，从而提高实时海况估计的可靠性。</p>
-            <p class="pub-en">Addressing spectral estimation errors induced by fixed-window stationarity assumptions in the wave buoy analogy (WBA), this paper defines semi-stationary sea states and proposes a wavelet-based adaptive segmentation algorithm that identifies transitions in ship-motion response spectra, mitigates disturbance amplification in the ill-posed inverse problem, and thereby improves the reliability of real-time sea-state estimation.</p>
-          </div>
-          <span class="pub-more">查看长摘要 / Read more →</span>
-        </a>
-      </article>
-      <article class="pub holo-card" data-scholar="optimising general configuration of wi">
-        <a class="pub-link" href="/publication/2023-bayesian-optimization-sailing/">
-          <figure class="pub-visual">
-            <img src="/images/graphical-abstracts/2023-bayesian-optimization-sailing-thumb.webp" alt="Graphical abstract: Bayesian Design Optimisation for Wing-Sailed Monohulls" width="768" height="512" loading="lazy" decoding="async">
-          </figure>
-          <div class="pub-venue">Journal of Marine Science and Engineering · 2023</div>
-          <h3>Optimising General Configuration of Wing-Sailed Autonomous Sailing Monohulls Using Bayesian Optimisation and Knowledge Transfer</h3>
-          <p class="pub-cite"><b>Yang An<sup>*</sup></b>, Feng Hu, Kuo Chen, and Jiancheng Yu<sup>*</sup>. (2023). "Optimising General Configuration of Wing-Sailed Autonomous Sailing Monohulls Using Bayesian Optimisation and Knowledge Transfer." <i>Journal of Marine Science and Engineering</i>. 11(4), 703.</p>
-          <div class="pub-excerpt">
-            <p class="pub-zh">针对翼帆无人单体帆船总体构型（帆、船体与龙骨尺寸匹配）设计空间广阔且缺乏可靠性能先验的问题，本文提出融合贝叶斯优化与知识迁移的仿真驱动设计框架，在“Seagull”原型上实现显著的航速提升，并相对传统离线代理方法明显降低计算成本。</p>
-            <p class="pub-en">Addressing the challenge of a large design space and scarce prior performance estimates for the general configuration of wing-sailed autonomous sailing monohulls (size matching among sail, hull, and keel), this paper proposes a simulation-driven design framework that combines Bayesian optimisation with knowledge transfer. Applied to the “Seagull” prototype, the framework yields substantial speed improvements while markedly reducing computational cost relative to conventional offline surrogate-based methods.</p>
-          </div>
-          <span class="pub-more">查看长摘要 / Read more →</span>
-        </a>
-      </article>
-      <article class="pub holo-card" data-scholar="towards a general design evaluation to">
-        <a class="pub-link" href="/publication/2022-vpp-development/">
-          <figure class="pub-visual">
-            <img src="/images/graphical-abstracts/2022-vpp-development-thumb.webp" alt="Graphical abstract: General VPP for Autonomous Sailing Monohulls" width="768" height="512" loading="lazy" decoding="async">
-          </figure>
-          <div class="pub-venue">Applied Ocean Research · 2022</div>
-          <h3>Towards a general design evaluation tool: The development and validation of a VPP for autonomous sailing monohulls</h3>
-          <p class="pub-cite"><b>Yang An</b>, Jiancheng Yu<sup>*</sup>, Feng Hu, and Zhenyu Wang. (2022). "Towards a general design evaluation tool: The development and validation of a VPP for autonomous sailing monohulls." <i>Applied Ocean Research</i>. 120, 103053.</p>
-          <div class="pub-excerpt">
-            <p class="pub-zh">针对任务定制且形态差异显著的无人单体帆船，本文建立通用速度预报程序（VPP）。增强遗传算法求解器无需性能先验即可实现收敛，邻域信息优化（NIBO）策略利用相邻风态信息加速求解；数值仿真与海试结果表明，该方法适用于概念设计阶段的性能评估。</p>
-            <p class="pub-en">For autonomous sailing monohulls characterised by mission-specific and morphologically diverse designs, this paper develops a generalised velocity prediction program (VPP). An enhanced genetic-algorithm solver converges without prior performance estimates, and a neighbourhood information-based optimisation (NIBO) strategy accelerates the solution by exploiting adjacent wind states. Numerical simulations and sea trials indicate that the method is suitable for performance evaluation at the conceptual design stage.</p>
-          </div>
-          <span class="pub-more">查看长摘要 / Read more →</span>
-        </a>
-      </article>
-      <article class="pub holo-card" data-scholar="autonomous sailboat design: a review f">
-        <a class="pub-link" href="/publication/2021-sailboat-design-review/">
-          <figure class="pub-visual">
-            <img src="/images/graphical-abstracts/2021-sailboat-design-review-thumb.webp" alt="Graphical abstract: Autonomous Sailboat Design Review" width="768" height="512" loading="lazy" decoding="async">
-          </figure>
-          <div class="pub-venue">Ocean Engineering · 2021</div>
-          <h3>Autonomous sailboat design: A review from the performance perspective</h3>
-          <p class="pub-cite"><b>Yang An</b>, Jiancheng Yu<sup>*</sup>, and Jin Zhang. (2021). "Autonomous sailboat design: A review from the performance perspective." <i>Ocean Engineering</i>. 238, 109753.</p>
-          <div class="pub-excerpt">
-            <p class="pub-zh">本文从海洋科学任务所关注的结构耐久性、能源自持能力、抗倾覆能力与航速四项关键性能出发，系统评述无人帆船设计的现状与瓶颈，并讨论场景定制设计、自适应机构与仿真驱动优化等发展方向，以期提升其作为海洋观测平台的能力。</p>
-            <p class="pub-en">This review systematically examines autonomous sailboat design from four performance perspectives central to marine science missions—structural durability, energy self-sufficiency, overturning resistance, and sailing speed—identifies present limitations, and discusses future directions including scenario-customised design, adaptive mechanisms, and simulation-based optimisation to enhance their utility as ocean observation platforms.</p>
-          </div>
-          <span class="pub-more">查看长摘要 / Read more →</span>
-        </a>
-      </article>
-    </section>
-    <section class="pub-group reveal">
-      <h2>会议论文 / Conference Papers</h2>
-      <article class="pub holo-card" data-scholar="high-fidelity process plant modeling o">
-        <a class="pub-link" href="/publication/2025-high-fidelity-modeling/">
-          <figure class="pub-visual">
-            <img src="/images/graphical-abstracts/2025-high-fidelity-modeling-thumb.webp" alt="Graphical abstract: High-fidelity wing-sail sailboat process model" width="768" height="512" loading="lazy" decoding="async">
-          </figure>
-          <div class="pub-venue">IFAC Conference on Control Applications in Marine Systems, Robotics, and Vehicles · 2025</div>
-          <h3>High-fidelity process plant modeling of an unmanned sailboat with a wing sail based on multi-body dynamics</h3>
-          <p class="pub-cite">B. Peng, <b>Y. An</b>, M. Zhang, and Z. Ren<sup>*</sup>. (2025). "High-fidelity process plant modeling of an unmanned sailboat with a wing sail based on multi-body dynamics." <i>IFAC-PapersOnLine</i>. 59(22), 525–530.</p>
-          <div class="pub-excerpt">
-            <p class="pub-zh">本文提出面向翼帆无人帆船的高保真 MATLAB/Simulink 过程对象模型。该模型在六自由度多体动力学框架下，融合 WAMIT 频域水动力系数与基于 CFD 系数图的 Morison 方程及面元分布载荷描述，并通过静力标定与波浪响应分析加以验证，可用于设计优化与控制算法评估。</p>
-            <p class="pub-en">This paper presents a high-fidelity MATLAB/Simulink process plant model for wing-sailed unmanned sailboats. Within a six-degree-of-freedom multi-body dynamics framework, the model integrates WAMIT frequency-domain hydrodynamic coefficients with Morison-equation and panel-based distributed loads derived from CFD coefficient maps, and is validated through static force characterisation and wave-response analysis for design optimisation and controller assessment.</p>
-          </div>
-          <span class="pub-more">查看长摘要 / Read more →</span>
-        </a>
-      </article>
-      <article class="pub holo-card" data-scholar="a coordinate coverage water area monit">
-        <a class="pub-link" href="/publication/2025-multi-usv-monitoring/">
-          <figure class="pub-visual">
-            <img src="/images/graphical-abstracts/2025-multi-usv-monitoring-thumb.webp" alt="Graphical abstract: Coordinated USV coverage in dynamic waters" width="768" height="512" loading="lazy" decoding="async">
-          </figure>
-          <div class="pub-venue">IEEE International Conference on Unmanned Systems (ICUS) · 2025</div>
-          <h3>A coordinate coverage water area monitoring scheme for multiple unmanned surface vehicles in dynamic environments</h3>
-          <p class="pub-cite">M. Zhang, Z. Ren<sup>*</sup>, Y. He, D. Li, L. Yang, and <b>Yang An</b>. (2025). "A Coordinate Coverage Water Area Monitoring Scheme for Multiple Unmanned Surface Vehicles in Dynamic Environments." <i>2025 IEEE International Conference on Unmanned Systems (ICUS)</i>.</p>
-          <div class="pub-excerpt">
-            <p class="pub-zh">针对动态扩展水污染区域的监测需求，本文提出一种多无人水面艇（USV）分布式协同覆盖方法。各艇实时共享覆盖地图与状态信息，在运动学约束下优化期望速度与航向，并利用相互疏离机制降低碰撞风险与冗余覆盖。</p>
-            <p class="pub-en">To address the monitoring of dynamically expanding water-pollution regions, this paper proposes a distributed coordinated coverage scheme for multiple unmanned surface vehicles (USVs). The vehicles exchange coverage maps and state information in real time, optimise desired velocity and heading under kinematic constraints, and employ mutual separation to reduce collision risk and redundant coverage.</p>
-          </div>
-          <span class="pub-more">查看长摘要 / Read more →</span>
-        </a>
-      </article>
-      <article class="pub holo-card" data-scholar="relative motion prediction for integra">
-        <a class="pub-link" href="/publication/2024-wind-turbine-prediction/">
-          <figure class="pub-visual">
-            <img src="/images/graphical-abstracts/2024-wind-turbine-prediction-thumb.webp" alt="Graphical abstract: Predicting relative motions for FOWT preassembly installation" width="768" height="512" loading="lazy" decoding="async">
-          </figure>
-          <div class="pub-venue">International Conference on Ocean, Offshore and Arctic Engineering (OMAE) · 2024</div>
-          <h3>Relative Motion Prediction for Integrated Floating Offshore Wind Turbine Installation Scheme Based on Data-Driven</h3>
-          <p class="pub-cite">Can Ma, Taiyu Zhang, Zongyuan Yang, <b>Yang An</b>, Xiang Yuan Zheng, and Zhengru Ren<sup>*</sup>. (2024). "Relative Motion Prediction for Integrated Floating Offshore Wind Turbine Installation Scheme Based on Data-Driven." <i>ASME 2024 OMAE</i>.</p>
-          <div class="pub-excerpt">
-            <p class="pub-zh">针对浮式海上风电机组“双体船运载预组装件并实施海上对接”的一体化安装方案，本文建立反向传播神经网络模型，依据相对运动的统计特征预测对接点极值相对位移与速度，为对接作业风险预警与现场决策提供数据驱动依据。</p>
-            <p class="pub-en">For an integrated floating offshore wind turbine (FOWT) installation scheme in which a catamaran transports onshore preassemblies for offshore mating, this paper develops a backpropagation neural network that predicts extreme relative displacements and velocities at the mating points from statistical motion features, thereby supporting hazard warning and operational decision-making.</p>
-          </div>
-          <span class="pub-more">查看长摘要 / Read more →</span>
-        </a>
-      </article>
-      <article class="pub holo-card" data-scholar="path planning for multipoint seabed su">
-        <a class="pub-link" href="/publication/2017-auv-path-planning/">
-          <figure class="pub-visual">
-            <img src="/images/graphical-abstracts/2017-auv-path-planning-thumb.webp" alt="Graphical abstract: AUV multipoint seabed survey planning" width="768" height="512" loading="lazy" decoding="async">
-          </figure>
-          <div class="pub-venue">OCEANS 2017 - Anchorage · 2017</div>
-          <h3>Path Planning for Multipoint Seabed Survey Mission Using Autonomous Underwater Vehicle</h3>
-          <p class="pub-cite"><b>Yang An</b>, Gaofei Xu, Chunhui Xu, Hongyu Zhao, and Jian Liu<sup>*</sup>. (2017). "Path Planning for Multipoint Seabed Survey Mission Using Autonomous Underwater Vehicle." <i>OCEANS 2017 - Anchorage</i>.</p>
-          <div class="pub-excerpt">
-            <p class="pub-zh">针对大尺度海域内离散多目标点的海底复测任务，本文提出两阶段贪心路径规划方法：首先通过迭代 K-means 聚类确定支撑船锚点位置，继而采用蚁群算法规划各锚点邻域内的访问顺序，以在续航约束下降低多点测量的总体代价。</p>
-            <p class="pub-en">For multipoint seabed resurvey missions with discrete targets distributed over large sea areas, this paper proposes a two-stage greedy path-planning method. Iterative K-means clustering first determines the locations of support-vessel anchor points; an ant colony algorithm then optimises the visit order within the neighbourhood of each anchor, thereby reducing the overall survey cost under endurance constraints.</p>
-          </div>
-          <span class="pub-more">查看长摘要 / Read more →</span>
-        </a>
-        <div class="pub-actions" style="margin-top:0.5rem">
-          <a href="https://github.com/anyang1991/multipoint-seabed-survey" target="_blank" rel="noopener noreferrer" aria-label="论文开源代码 / Open-source code for Multipoint Seabed Survey" style="font-size:12px;line-height:20px;letter-spacing:0.04em">GitHub Code</a>
         </div>
       </article>
     </section>
-    <section class="pub-group reveal">
-      <h2>学位论文 / Dissertations</h2>
-      <article class="pub holo-card" data-scholar="research on design and optimization me">
-        <a class="pub-link" href="/publication/2023-phd-thesis/">
-          <figure class="pub-visual">
-            <img src="/images/graphical-abstracts/2023-phd-thesis-thumb.webp" alt="Graphical abstract: Designing faster autonomous sailboats through evaluation, optimization and stabilizing hydrofoils" width="768" height="512" loading="lazy" decoding="async">
-          </figure>
-          <div class="pub-venue">Chinese Doctoral Dissertations Full-text Database · 2023</div>
-          <h3>Research on Design and Optimization Methods for the Speed Performance of Autonomous Sailboats (面向航速最优的无人帆船设计与优化方法研究)</h3>
-          <p class="pub-cite"><b>Yang An</b>.(2023). "Design and Optimization Methods for Autonomous Sailboats Targeting Speed Performance." <i>Ph.D. Dissertation</i>.</p>
-          <div class="pub-excerpt">
-            <p class="pub-zh">本论文围绕无人帆船航速性能不足这一核心问题，系统分析航速与抗倾覆能力之间的矛盾，并沿三条技术路线展开研究：基于计算流体力学与优化求解的速度预报程序（VPP）评价方法、融合贝叶斯优化与知识迁移的仿真驱动总体设计方法，以及被动水翼增稳以实现间接提速的设计方案。VPP 预测结果经“海鸥号”（Seagull）原理样机海试数据验证，设计优化与水翼方案则经仿真验证。</p>
-            <p class="pub-en">This doctoral dissertation addresses the limited sailing speed of autonomous sailboats by systematically analysing the conflict between speed and capsize resistance, and develops three complementary approaches: a velocity prediction program (VPP) for performance evaluation based on computational fluid dynamics and optimisation, a simulation-driven configuration design method combining Bayesian optimisation with knowledge transfer, and a passive-hydrofoil stabilisation scheme for indirect speed improvement. The VPP predictions are validated against sea-trial data from the “Seagull” prototype, while the design-optimisation and hydrofoil methods are validated in simulation.</p>
-          </div>
-          <span class="pub-more">查看长摘要 / Read more →</span>
+
+    <section class="pub-group">
+      <h2>期刊论文 / Journal Articles</h2>
+      <article class="pub paper" data-scholar="sailing forward: a review of contrasts">
+        <header>
+          <div class="pub-venue">Journal of Ocean Engineering and Science · 2026</div>
+          <h3 lang="en"><a href="/publication/2026-sailing-forward-review/">Sailing forward: A review of contrasts and synergies between racing and robotic sailing</a></h3>
+          <p class="authors"><b>Yang An</b>, Jean-Baptiste RG Souppez, Zhikang Ge, Bo Peng, Mengwei Zhang, Gaofei Xu, and Zhengru Ren<sup>*</sup></p>
+        </header>
+        <a class="diagram" href="/images/graphical-abstracts/2026-sailing-forward-review.webp" target="_blank" rel="noopener">
+          <img src="/images/graphical-abstracts/2026-sailing-forward-review-thumb.webp" alt="Graphical abstract: Racing and robotic sailing synergies" width="768" height="512" loading="lazy" decoding="async">
+          <span>放大图摘 / Full size ↗</span>
         </a>
+        <div class="findings">
+          <p>从部件性能评估、整船建模、运动控制与气象航路规划四个层面，系统比较竞技帆船与机器人帆船的技术体系。基于技术成熟度、迁移潜力等五项指标，评估两领域间技术迁移的方向与制约因素。</p>
+          <p lang="en">This review compares racing and robotic sailing across component performance assessment, vessel modelling, motion control and weather routing. A five-criterion framework assesses which methods can transfer between the two fields, which field stands to benefit and what limits adoption.</p>
+        </div>
+        <div class="paper-links">
+          <a href="/publication/2026-sailing-forward-review/">论文详情 / Details →</a>
+          <a href="/files/JOES-2026-1.pdf" target="_blank" rel="noopener">PDF ↗</a>
+
+        </div>
+      </article>
+      <article class="pub paper" data-scholar="estimating semi-stationary sea states ">
+        <header>
+          <div class="pub-venue">Ocean Engineering · 2026</div>
+          <h3 lang="en"><a href="/publication/2025-sea-state-estimation/">Estimating semi-stationary sea states through wavelet-based adaptive segmentation of ship motions</a></h3>
+          <p class="authors">Taiyu Zhang, Can Ma, <b>Yang An</b>, and Zhengru Ren<sup>*</sup></p>
+        </header>
+        <a class="diagram" href="/images/graphical-abstracts/2025-sea-state-estimation.webp" target="_blank" rel="noopener">
+          <img src="/images/graphical-abstracts/2025-sea-state-estimation-thumb.webp" alt="Graphical abstract: Adaptive wavelet segmentation for sea-state estimation" width="768" height="512" loading="lazy" decoding="async">
+          <span>放大图摘 / Full size ↗</span>
+        </a>
+        <div class="findings">
+          <p>固定时间窗内的平稳性假设会使时变海况下的船舶响应谱估计产生偏差。基于小波分析识别海况转折点，在相对平稳的区间内分别反演方向波谱。动力定位仿真表明，自适应分段较固定时间窗能更稳健地跟踪海况演化。</p>
+          <p lang="en">Assuming stationarity over fixed time windows can bias ship response spectra in evolving seas. Wavelet analysis identifies transitions in ship motions, allowing directional wave spectra to be estimated over locally stationary intervals. In dynamic positioning simulations, adaptive segmentation tracked sea state evolution more reliably than fixed windows.</p>
+        </div>
+        <div class="paper-links">
+          <a href="/publication/2025-sea-state-estimation/">论文详情 / Details →</a>
+          <a href="/files/OE-2026-1.pdf" target="_blank" rel="noopener">PDF ↗</a>
+
+        </div>
+      </article>
+      <article class="pub paper" data-scholar="optimising general configuration of wi">
+        <header>
+          <div class="pub-venue">Journal of Marine Science and Engineering · 2023</div>
+          <h3 lang="en"><a href="/publication/2023-bayesian-optimization-sailing/">Optimising General Configuration of Wing-Sailed Autonomous Sailing Monohulls Using Bayesian Optimisation and Knowledge Transfer</a></h3>
+          <p class="authors"><b>Yang An<sup>*</sup></b>, Feng Hu, Kuo Chen, and Jiancheng Yu<sup>*</sup></p>
+        </header>
+        <a class="diagram" href="/images/graphical-abstracts/2023-bayesian-optimization-sailing.webp" target="_blank" rel="noopener">
+          <img src="/images/graphical-abstracts/2023-bayesian-optimization-sailing-thumb.webp" alt="Graphical abstract: Bayesian Design Optimisation for Wing-Sailed Monohulls" width="768" height="512" loading="lazy" decoding="async">
+          <span>放大图摘 / Full size ↗</span>
+        </a>
+        <div class="findings">
+          <p>将贝叶斯优化与知识迁移相结合，利用既有计算流体力学（CFD）数据降低翼帆无人帆船总体设计的采样成本。在横倾角不超过 26° 的约束下，优化后的 Seagull 帆装提高了迎风与顺风航速。</p>
+          <p lang="en">A Bayesian optimisation framework transfers information from previous CFD simulations to reduce the sampling cost of wing-sailed monohull design. With heel limited to 26°, the optimised sail plan for Seagull increased predicted speeds both upwind and downwind.</p>
+        </div>
+        <div class="paper-links">
+          <a href="/publication/2023-bayesian-optimization-sailing/">论文详情 / Details →</a>
+          <a href="/files/JMSE-2023-1.pdf" target="_blank" rel="noopener">PDF ↗</a>
+
+        </div>
+      </article>
+      <article class="pub paper" data-scholar="towards a general design evaluation to">
+        <header>
+          <div class="pub-venue">Applied Ocean Research · 2022</div>
+          <h3 lang="en"><a href="/publication/2022-vpp-development/">Towards a general design evaluation tool: The development and validation of a VPP for autonomous sailing monohulls</a></h3>
+          <p class="authors"><b>Yang An</b>, Jiancheng Yu<sup>*</sup>, Feng Hu, and Zhenyu Wang</p>
+        </header>
+        <a class="diagram" href="/images/graphical-abstracts/2022-vpp-development.webp" target="_blank" rel="noopener">
+          <img src="/images/graphical-abstracts/2022-vpp-development-thumb.webp" alt="Graphical abstract: General VPP for Autonomous Sailing Monohulls" width="768" height="512" loading="lazy" decoding="async">
+          <span>放大图摘 / Full size ↗</span>
+        </a>
+        <div class="findings">
+          <p>针对非常规无人单体帆船，构建无需航速先验估计的速度预报程序（VPP）。增强遗传算法利用相邻风况下解的连续性加速收敛并减小预报波动。数值计算与海试验证了该方法的适用性。</p>
+          <p lang="en">A velocity prediction program for unconventional autonomous monohulls uses an enhanced genetic algorithm that requires no initial speed estimate. Reusing solutions across neighbouring wind conditions accelerates convergence and reduces fluctuations in predicted speed. Numerical tests and sea trials evaluated the method.</p>
+        </div>
+        <div class="paper-links">
+          <a href="/publication/2022-vpp-development/">论文详情 / Details →</a>
+          <a href="/files/APOR-2022-1.pdf" target="_blank" rel="noopener">PDF ↗</a>
+
+        </div>
+      </article>
+      <article class="pub paper" data-scholar="autonomous sailboat design: a review f">
+        <header>
+          <div class="pub-venue">Ocean Engineering · 2021</div>
+          <h3 lang="en"><a href="/publication/2021-sailboat-design-review/">Autonomous sailboat design: A review from the performance perspective</a></h3>
+          <p class="authors"><b>Yang An</b>, Jiancheng Yu<sup>*</sup>, and Jin Zhang</p>
+        </header>
+        <a class="diagram" href="/images/graphical-abstracts/2021-sailboat-design-review.webp" target="_blank" rel="noopener">
+          <img src="/images/graphical-abstracts/2021-sailboat-design-review-thumb.webp" alt="Graphical abstract: Autonomous Sailboat Design Review" width="768" height="512" loading="lazy" decoding="async">
+          <span>放大图摘 / Full size ↗</span>
+        </a>
+        <div class="findings">
+          <p>围绕结构耐久性、能源自持能力、抗倾覆能力与航速，评述无人帆船面向长期海洋观测的设计方法。统计分析揭示了航速与抗倾覆能力之间的权衡，以及现有设计对不同观测任务需求考虑不足的问题。</p>
+          <p lang="en">This review examines how autonomous sailboats designed for long-term ocean observation balance structural durability, energy autonomy, capsize resistance and speed. A statistical analysis highlights the trade-off between speed and capsize resistance and the limited role of mission requirements in existing designs.</p>
+        </div>
+        <div class="paper-links">
+          <a href="/publication/2021-sailboat-design-review/">论文详情 / Details →</a>
+          <a href="/files/OE-2021-1.pdf" target="_blank" rel="noopener">PDF ↗</a>
+
+        </div>
+      </article>
+    </section>
+    <section class="pub-group">
+      <h2>会议论文 / Conference Papers</h2>
+      <article class="pub paper" data-scholar="high-fidelity process plant modeling o">
+        <header>
+          <div class="pub-venue">IFAC Conference on Control Applications in Marine Systems, Robotics, and Vehicles · 2025</div>
+          <h3 lang="en"><a href="/publication/2025-high-fidelity-modeling/">High-fidelity process plant modeling of an unmanned sailboat with a wing sail based on multi-body dynamics</a></h3>
+          <p class="authors">B. Peng, <b>Y. An</b>, M. Zhang, and Z. Ren<sup>*</sup></p>
+        </header>
+        <a class="diagram" href="/images/graphical-abstracts/2025-high-fidelity-modeling.webp" target="_blank" rel="noopener">
+          <img src="/images/graphical-abstracts/2025-high-fidelity-modeling-thumb.webp" alt="Graphical abstract: High-fidelity wing-sail sailboat process model" width="768" height="512" loading="lazy" decoding="async">
+          <span>放大图摘 / Full size ↗</span>
+        </a>
+        <div class="findings">
+          <p>建立翼帆无人帆船六自由度多体动力学模型，耦合帆、舵、龙骨与船体的运动及载荷。模型采用势流理论计算船体波浪响应，结合 CFD 升阻力系数估算翼面载荷。静力与波浪激励响应分析验证了模型的物理一致性。</p>
+          <p lang="en">A six-degree-of-freedom multibody model couples the wing sail, rudder, keel and hull of an autonomous sailboat. It combines potential-flow predictions of hull response with CFD-derived lift and drag coefficients for the foils. Static and wave-excitation tests confirmed physically consistent responses.</p>
+        </div>
+        <div class="paper-links">
+          <a href="/publication/2025-high-fidelity-modeling/">论文详情 / Details →</a>
+          <a href="/files/IFAC-CAMS-2025-1.pdf" target="_blank" rel="noopener">PDF ↗</a>
+
+        </div>
+      </article>
+      <article class="pub paper" data-scholar="a coordinate coverage water area monit">
+        <header>
+          <div class="pub-venue">IEEE International Conference on Unmanned Systems (ICUS) · 2025</div>
+          <h3 lang="en"><a href="/publication/2025-multi-usv-monitoring/">A coordinate coverage water area monitoring scheme for multiple unmanned surface vehicles in dynamic environments</a></h3>
+          <p class="authors">M. Zhang, Z. Ren<sup>*</sup>, Y. He, D. Li, L. Yang, and <b>Yang An</b></p>
+        </header>
+        <a class="diagram" href="/images/graphical-abstracts/2025-multi-usv-monitoring.webp" target="_blank" rel="noopener">
+          <img src="/images/graphical-abstracts/2025-multi-usv-monitoring-thumb.webp" alt="Graphical abstract: Coordinated USV coverage in dynamic waters" width="768" height="512" loading="lazy" decoding="async">
+          <span>放大图摘 / Full size ↗</span>
+        </a>
+        <div class="findings">
+          <p>针对水体污染扩散过程中的协同监测，多艘无人艇实时共享覆盖地图与运动状态，在运动学约束下规划航速和航向。艇间分离机制用于降低碰撞风险与重复覆盖率。仿真表明，增加艇数可缩短全域覆盖时间。</p>
+          <p lang="en">To monitor spreading pollutants, unmanned surface vessels share coverage maps and motion states in real time. Each vessel plans its speed and heading subject to kinematic constraints, with a separation rule to limit collisions and repeated coverage. In simulations, larger fleets completed coverage sooner.</p>
+        </div>
+        <div class="paper-links">
+          <a href="/publication/2025-multi-usv-monitoring/">论文详情 / Details →</a>
+          <a href="/files/IEEE-ICUS-2025-1.pdf" target="_blank" rel="noopener">PDF ↗</a>
+
+        </div>
+      </article>
+      <article class="pub paper" data-scholar="relative motion prediction for integra">
+        <header>
+          <div class="pub-venue">International Conference on Ocean, Offshore and Arctic Engineering (OMAE) · 2024</div>
+          <h3 lang="en"><a href="/publication/2024-wind-turbine-prediction/">Relative Motion Prediction for Integrated Floating Offshore Wind Turbine Installation Scheme Based on Data-Driven</a></h3>
+          <p class="authors">Can Ma, Taiyu Zhang, Zongyuan Yang, <b>Yang An</b>, Xiang Yuan Zheng, and Zhengru Ren<sup>*</sup></p>
+        </header>
+        <a class="diagram" href="/images/graphical-abstracts/2024-wind-turbine-prediction.webp" target="_blank" rel="noopener">
+          <img src="/images/graphical-abstracts/2024-wind-turbine-prediction-thumb.webp" alt="Graphical abstract: Predicting relative motions for FOWT preassembly installation" width="768" height="512" loading="lazy" decoding="async">
+          <span>放大图摘 / Full size ↗</span>
+        </a>
+        <div class="findings">
+          <p>基于多海况安装仿真数据，采用反向传播神经网络预测风机预组装件与浮式基础对接时的相对运动。以前一时段的均值和低阶中心矩为输入，对接点相对位移和速度极值的预测决定系数（R²）最高约为 0.95。</p>
+          <p lang="en">A neural network trained on installation simulations predicts extreme relative displacements and velocities at the mating points of a wind turbine assembly and its floating foundation. Using means and low-order central moments from the preceding interval, the model achieved R² values of up to approximately 0.95.</p>
+        </div>
+        <div class="paper-links">
+          <a href="/publication/2024-wind-turbine-prediction/">论文详情 / Details →</a>
+          <a href="/files/ASME-OMAE-2024-1.pdf" target="_blank" rel="noopener">PDF ↗</a>
+
+        </div>
+      </article>
+      <article class="pub paper" data-scholar="path planning for multipoint seabed su">
+        <header>
+          <div class="pub-venue">OCEANS 2017 - Anchorage · 2017</div>
+          <h3 lang="en"><a href="/publication/2017-auv-path-planning/">Path Planning for Multipoint Seabed Survey Mission Using Autonomous Underwater Vehicle</a></h3>
+          <p class="authors"><b>Yang An</b>, Gaofei Xu, Chunhui Xu, Hongyu Zhao, and Jian Liu<sup>*</sup></p>
+        </header>
+        <a class="diagram" href="/images/graphical-abstracts/2017-auv-path-planning.webp" target="_blank" rel="noopener">
+          <img src="/images/graphical-abstracts/2017-auv-path-planning-thumb.webp" alt="Graphical abstract: AUV multipoint seabed survey planning" width="768" height="512" loading="lazy" decoding="async">
+          <span>放大图摘 / Full size ↗</span>
+        </a>
+        <div class="findings">
+          <p>将大范围海底多点复测的航次规划分解为支撑船锚位选择与自主水下航行器（AUV）路径优化两个阶段。采用迭代 K-means 聚类确定锚位，再以蚁群算法优化邻近测点的访问顺序。仿真验证了该方法在多 AUV 部署中的可行性。</p>
+          <p lang="en">A two-stage method plans autonomous underwater vehicle (AUV) missions to revisit dispersed seabed targets. Iterative K-means clustering selects support vessel anchoring sites, and an ant colony algorithm determines the order in which nearby targets are visited. Simulations demonstrated feasibility for multi-AUV deployments.</p>
+        </div>
+        <div class="paper-links">
+          <a href="/publication/2017-auv-path-planning/">论文详情 / Details →</a>
+          <a href="/files/IEEE-OCEANS-2017-1.pdf" target="_blank" rel="noopener">PDF ↗</a>
+          <a href="https://github.com/anyang1991/multipoint-seabed-survey" target="_blank" rel="noopener">GitHub Code ↗</a>
+        </div>
+      </article>
+    </section>
+    <section class="pub-group">
+      <h2>学位论文 / Dissertations</h2>
+      <article class="pub paper" data-scholar="research on design and optimization me">
+        <header>
+          <div class="pub-venue">Chinese Doctoral Dissertations Full-text Database · 2023</div>
+          <h3 lang="en"><a href="/publication/2023-phd-thesis/">Research on Design and Optimization Methods for the Speed Performance of Autonomous Sailboats (面向航速最优的无人帆船设计与优化方法研究)</a></h3>
+          <p class="authors"><b>Yang An</b></p>
+        </header>
+        <a class="diagram" href="/images/graphical-abstracts/2023-phd-thesis.webp" target="_blank" rel="noopener">
+          <img src="/images/graphical-abstracts/2023-phd-thesis-thumb.webp" alt="Graphical abstract: Designing faster autonomous sailboats through evaluation, optimization and stabilizing hydrofoils" width="768" height="512" loading="lazy" decoding="async">
+          <span>放大图摘 / Full size ↗</span>
+        </a>
+        <div class="findings">
+          <p>博士论文研究抗倾覆约束下无人帆船的航速优化。建立基于 CFD 的航速预报方法，结合贝叶斯优化与知识迁移匹配帆、船体与龙骨的尺寸，并通过仿真评估被动水翼展弦比对稳性、阻力与航速的影响。</p>
+          <p lang="en">This dissertation investigates how to improve autonomous sailboat speed under constraints on capsize resistance. It combines CFD-based velocity prediction with Bayesian optimisation and knowledge transfer to size the sail, hull and keel. Simulations quantify how passive hydrofoil aspect ratio affects stability, drag and speed.</p>
+        </div>
+        <div class="paper-links">
+          <a href="/publication/2023-phd-thesis/">论文详情 / Details →</a>
+          <a href="/files/PhD-Dissertation.pdf" target="_blank" rel="noopener">PDF ↗</a>
+
+        </div>
       </article>
     </section>
   </main>
@@ -242,7 +294,7 @@
       <span>SANYA · 18.3°N 109.5°E · IDSSE, CAS</span>
     </div>
   </footer>
-  <script src="/assets/js/cyber.js?v=20261031-responsive-v4"></script>
+  <script src="/assets/js/cyber.js?v=20261212"></script>
   <script>
     // Scholar 指标: 与主页共用 assets/data/scholar.json (GitHub Actions 每日更新)
     (function () {
@@ -264,7 +316,7 @@
             });
           }
           var note = document.getElementById("stats-note");
-          if (note && d.updated) note.innerHTML = 'Updated: <strong>' + d.updated + '</strong> (auto)';
+          if (note && d.updated) note.innerHTML = 'Updated: <strong>' + d.updated + '</strong>';
         })
         .catch(function () {});
     })();
