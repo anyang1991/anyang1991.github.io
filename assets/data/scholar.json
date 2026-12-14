@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13",
-  "citations": 140,
+  "updated": "2026-12-14",
+  "citations": 141,
   "h_index": 4,
   "i10_index": 4,
   "cites_per_year": {
@@ -9,12 +9,12 @@
     "2023": 17,
     "2024": 21,
     "2025": 27,
-    "2026": 64
+    "2026": 65
   },
   "articles": [
     {
       "title": "Autonomous sailboat design: A review from the performance perspective",
-      "cites": 76,
+      "cites": 77,
       "year": ""
     },
     {
