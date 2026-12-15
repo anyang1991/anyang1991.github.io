@@ -21,11 +21,13 @@ jobs:
           python-version: "3.12"
       - name: Fetch Scholar stats
         run: python scripts/update_scholar.py
+      - name: Sync static Scholar metrics
+        run: python scripts/sync_metrics.py
       - name: Commit updated data
         run: |
           git config user.name "scholar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/data/scholar.json
+          git add assets/data/scholar.json index.html publications/index.html
           if git diff --cached --quiet; then
             echo "no changes"
           else

@@ -1,0 +1,99 @@
+{
+  "name": "Yang An",
+  "name_zh": "安洋",
+  "given_name": "Yang",
+  "family_name": "An",
+  "url": "https://anyang.space/",
+  "position": "Engineer",
+  "position_zh": "工程师",
+  "affiliation": "Institute of Deep-sea Science and Engineering, Chinese Academy of Sciences",
+  "affiliation_zh": "中国科学院深海科学与工程研究所",
+  "bio": {
+    "zh": "中国科学院大学机械电子工程工学博士，曾于清华大学深圳国际研究生院从事博士后研究，现任中国科学院深海科学与工程研究所工程师。 研究方向主要包括无人帆船系统优化设计、路径规划，以及面向人类竞技帆船操作经验的航行策略迁移，致力于提升复杂海况下无人帆船的海洋观测效率。",
+    "en": "I am an Engineer at the Institute of Deep-sea Science and Engineering, Chinese Academy of Sciences, focusing on the performance and efficiency of autonomous sailboats in complex marine environments. My academic background includes a Ph.D. in Mechatronic Engineering, with specialization in vessel performance via multidisciplinary design optimization. As a postdoctoral researcher, I pivoted toward intelligent navigation—bridging human sailing expertise and robotic control. I am always open to collaboration on autonomous and competitive sailing."
+  },
+  "profiles": {
+    "Google Scholar": "https://scholar.google.com/citations?user=1vLLs6wAAAAJ&hl=en",
+    "ORCID": "https://orcid.org/0000-0001-8838-3197",
+    "ResearchGate": "https://www.researchgate.net/profile/Yang-An-12",
+    "GitHub": "https://github.com/anyang1991"
+  },
+  "research_interests": [
+    {
+      "zh": "无人帆船",
+      "en": "Autonomous Sailboats"
+    },
+    {
+      "zh": "海洋机器人",
+      "en": "Marine Robotics"
+    },
+    {
+      "zh": "基于仿真的优化",
+      "en": "Simulation-Based Optimization"
+    },
+    {
+      "zh": "自适应路径规划",
+      "en": "Adaptive Path Planning"
+    },
+    {
+      "zh": "基于学习的控制",
+      "en": "Learning-Based Control"
+    }
+  ],
+  "education_and_employment": [
+    {
+      "period": "2015–2023",
+      "role": "硕博连读 · Ph.D. Mechatronic Engineering",
+      "institution": {
+        "zh": "中国科学院大学 · 中国科学院沈阳自动化研究所 · 沈阳",
+        "en": "University of Chinese Academy of Sciences · Shenyang Institute of Automation, Chinese Academy of Sciences · Shenyang"
+      }
+    },
+    {
+      "period": "2015–2016",
+      "role": "联合培养 · Joint Training",
+      "institution": {
+        "zh": "中国科学技术大学 · 精密机械与精密仪器系",
+        "en": "University of Science and Technology of China"
+      }
+    },
+    {
+      "period": "2010–2014",
+      "role": "本科 · B.Eng. Naval Architecture and Ocean Engineering",
+      "institution": {
+        "zh": "大连海洋大学 · 航海与船舶工程学院 · 大连",
+        "en": "Dalian Ocean University · Dalian"
+      }
+    },
+    {
+      "period": "2026.02–Present",
+      "role": "工程师 · 深海信息技术研究室",
+      "institution": {
+        "zh": "中国科学院深海科学与工程研究所 · 三亚",
+        "en": "Institute of Deep-sea Science and Engineering, Chinese Academy of Sciences · Sanya"
+      }
+    },
+    {
+      "period": "2023–2025",
+      "role": "博士后 · Postdoctoral Researcher",
+      "institution": {
+        "zh": "清华大学 · 清华大学深圳国际研究生院 · 深圳",
+        "en": "Tsinghua University · Tsinghua Shenzhen International Graduate School · Shenzhen"
+      }
+    }
+  ],
+  "editorial_board": [
+    "Journal of Sailing Technology"
+  ],
+  "reviewer": [
+    "IEEE Journal of Oceanic Engineering",
+    "Ocean Engineering",
+    "Structural and Multidisciplinary Optimization",
+    "Journal of Sailing Technology"
+  ],
+  "cv": {
+    "zh-CN": "https://anyang.space/files/Yang-An-CV.pdf",
+    "en": "https://anyang.space/files/Yang-An-CV-EN.pdf"
+  },
+  "scholar_metrics_url": "https://anyang.space/assets/data/scholar.json"
+}

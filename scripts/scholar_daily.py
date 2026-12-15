@@ -142,9 +142,13 @@ def main():
         log("no change")
         return
 
-    run([GIT, "-C", REPO, "add", "assets/data/scholar.json"])
+    html = ["index.html", "publications/index.html"]
+    if run([GIT, "diff", "--quiet", "HEAD", "--", *html]).returncode != 0:
+        sys.exit("Local HTML changes, skipping automatic commit")
+    subprocess.run([PY, "scripts/sync_metrics.py"], check=True)
     date = datetime.date.today().isoformat()
-    run([GIT, "commit", "-q", "-m", f"scholar: daily stats update {date}"])
+    subprocess.run([GIT, "commit", "-q", "-m", f"scholar: daily stats update {date}",
+                    "--only", "--", "assets/data/scholar.json", *html], check=True)
     # push failures come in two flavours: flaky cross-border network
     # (alternate direct/proxy) and a diverged remote from another
     # session (pull --rebase before retrying; abort on conflict)

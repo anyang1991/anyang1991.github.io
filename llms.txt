@@ -1,0 +1,35 @@
+# Yang An (安洋)
+
+> Engineer at the Institute of Deep-sea Science and Engineering, Chinese Academy of Sciences. Research on autonomous sailboats, marine robotics and navigation.
+
+ORCID [0000-0001-8838-3197](https://orcid.org/0000-0001-8838-3197). An is the family name. Publication years follow the citation, not the URL slug.
+
+## Research records
+
+- [Research index](https://anyang.space/agent/): Evidence, limitations and PDF page links.
+- [Profile](https://anyang.space/data/profile.json): Identity, education, employment and bilingual CV links.
+- [Publications](https://anyang.space/data/publications.json): Bilingual summaries, methods, results and validation types. Evidence pages count from the first PDF page. Reviews synthesise previous work.
+- [Projects](https://anyang.space/data/projects.json): Roles and scheduled years. A date range alone does not establish completion.
+- [Software](https://anyang.space/data/software.json): GitHub repositories and screenshots.
+- [Scholar metrics](https://anyang.space/assets/data/scholar.json): Profile totals as of the updated date. The profile and site catalogues can differ.
+
+## Publications
+
+- [Coverage Path Planning for Autonomous Sailboats in Inhomogeneous and Time-Varying Oceans: A Spatiotemporal Optimization Approach](https://anyang.space/publication/2026-coverage-path-planning/): 2026, preprint.
+- [Sailing forward: A review of contrasts and synergies between racing and robotic sailing](https://anyang.space/publication/2026-sailing-forward-review/): 2026, journal article.
+- [Estimating semi-stationary sea states through wavelet-based adaptive segmentation of ship motions](https://anyang.space/publication/2025-sea-state-estimation/): 2026, journal article.
+- [Optimising General Configuration of Wing-Sailed Autonomous Sailing Monohulls Using Bayesian Optimisation and Knowledge Transfer](https://anyang.space/publication/2023-bayesian-optimization-sailing/): 2023, journal article.
+- [Towards a general design evaluation tool: The development and validation of a VPP for autonomous sailing monohulls](https://anyang.space/publication/2022-vpp-development/): 2022, journal article.
+- [Autonomous sailboat design: A review from the performance perspective](https://anyang.space/publication/2021-sailboat-design-review/): 2021, journal article.
+- [High-fidelity process plant modeling of an unmanned sailboat with a wing sail based on multi-body dynamics](https://anyang.space/publication/2025-high-fidelity-modeling/): 2025, conference paper.
+- [A coordinate coverage water area monitoring scheme for multiple unmanned surface vehicles in dynamic environments](https://anyang.space/publication/2025-multi-usv-monitoring/): 2025, conference paper.
+- [Relative Motion Prediction for Integrated Floating Offshore Wind Turbine Installation Scheme Based on Data-Driven](https://anyang.space/publication/2024-wind-turbine-prediction/): 2024, conference paper.
+- [Path Planning for Multipoint Seabed Survey Mission Using Autonomous Underwater Vehicle](https://anyang.space/publication/2017-auv-path-planning/): 2017, conference paper.
+- [Research on Design and Optimization Methods for the Speed Performance of Autonomous Sailboats (面向航速最优的无人帆船设计与优化方法研究)](https://anyang.space/publication/2023-phd-thesis/): 2023, doctoral dissertation.
+
+## Optional
+
+- [Home](https://anyang.space/)
+- [CV](https://anyang.space/cv/)
+- [Projects and competitions](https://anyang.space/projects/)
+- [Lab](https://anyang.space/github/)

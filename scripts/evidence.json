@@ -1,0 +1,292 @@
+{
+  "2017-auv-path-planning": {
+    "research_topics": [
+      "Autonomous underwater vehicles",
+      "Seabed surveys",
+      "Mission planning"
+    ],
+    "research_problem": "How can a support vessel deploy autonomous underwater vehicles (AUVs) to revisit dispersed seabed targets within endurance and capacity limits?",
+    "method": "Iterative K-means clustering selects anchoring sites. An ant colony algorithm then orders visits to nearby targets.",
+    "contributions": [
+      "The two-stage planner found feasible routes for single- and multi-AUV missions in the simulated survey area."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation"
+      ],
+      "summary": "The simulation used synthetic target locations, a vehicle speed of 1 knot and a 40-hour endurance limit."
+    },
+    "scope": "The greedy decomposition assumes that the support vessel waits at each anchoring site and does not guarantee a globally optimal route.",
+    "evidence_pages": [
+      1,
+      2,
+      4,
+      5
+    ]
+  },
+  "2021-sailboat-design-review": {
+    "research_topics": [
+      "Autonomous sailboats",
+      "Vessel design",
+      "Mission performance"
+    ],
+    "research_problem": "Which design choices affect the ability of autonomous sailboats to carry out marine science missions?",
+    "method": "The review compares published designs and mission records across structural durability, energy autonomy, capsize resistance and sailing speed.",
+    "contributions": [
+      "The spread of dimensionless design ratios illustrates the limits of scaling an existing platform to a new mission.",
+      "The review identifies simulation and multidisciplinary optimisation as ways to evaluate trade-offs early in design."
+    ],
+    "validation": {
+      "types": [
+        "literature_review"
+      ],
+      "summary": "The evidence combines published mission reports with a statistical comparison of existing hull and rig configurations."
+    },
+    "scope": "The findings describe design trends across a heterogeneous fleet. They do not predict the performance of a particular new vessel.",
+    "evidence_pages": [
+      1,
+      9,
+      13
+    ]
+  },
+  "2022-vpp-development": {
+    "research_topics": [
+      "Autonomous sailboats",
+      "Velocity prediction programs",
+      "Design evaluation"
+    ],
+    "research_problem": "How can designers predict the sailing speed of an unconventional autonomous monohull with limited reference data?",
+    "method": "A velocity prediction program (VPP) combines force models with a genetic algorithm that reuses solutions from neighbouring wind conditions.",
+    "contributions": [
+      "Reusing nearby solutions reduced the computational cost of the search.",
+      "Grouped measurements from the Seagull prototype broadly followed predicted speed trends."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation",
+        "sea_trial"
+      ],
+      "summary": "The study compared numerical solvers and checked speed predictions against directional sailing trials in Qingdao in October 2019."
+    },
+    "scope": "The trials covered one prototype in light winds. Speed overprediction increased with wind speed, and the model omitted wind gradients and added wave resistance.",
+    "evidence_pages": [
+      1,
+      11,
+      12
+    ]
+  },
+  "2023-bayesian-optimization-sailing": {
+    "research_topics": [
+      "Autonomous sailboats",
+      "Bayesian optimisation",
+      "Knowledge transfer",
+      "Wing sails"
+    ],
+    "research_problem": "How can designers size a wing sail when each performance evaluation requires a costly fluid dynamics simulation?",
+    "method": "Bayesian optimisation transfers information between related sailing conditions to reuse computational fluid dynamics (CFD) evaluations.",
+    "contributions": [
+      "Knowledge transfer accelerated early convergence.",
+      "For the first Pareto design in Table 3, predicted downwind speed rose from 0.81 to 1.67 m/s and upwind speed from 1.36 to 1.98 m/s."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation",
+        "benchmark"
+      ],
+      "summary": "Simulations compared optimisation with and without knowledge transfer and evaluated alternative wing sails against the original Seagull design."
+    },
+    "scope": "The reported speed gains are predictions from a three-degree-of-freedom model. They have not been measured on the redesigned vessel.",
+    "evidence_pages": [
+      1,
+      13,
+      16
+    ]
+  },
+  "2023-phd-thesis": {
+    "research_topics": [
+      "Autonomous sailboats",
+      "Velocity prediction programs",
+      "Design optimisation",
+      "Hydrofoils"
+    ],
+    "research_problem": "How can an autonomous sailboat gain speed while retaining sufficient resistance to capsize?",
+    "method": "The dissertation combines CFD-based velocity prediction, Bayesian optimisation with knowledge transfer and a study of passive stabilising hydrofoils.",
+    "contributions": [
+      "The velocity prediction model reproduced the broad speed trends of the Seagull prototype.",
+      "Simulations quantified how changing the configuration and hydrofoil aspect ratio affected speed and stability."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation",
+        "sea_trial",
+        "benchmark"
+      ],
+      "summary": "The original prototype underwent trials in Qingdao in 2019. The dissertation compares its measured speeds with model predictions and evaluates design changes numerically."
+    },
+    "scope": "The sea trial tested the speed model on the original boat in light winds. The optimised configuration was evaluated in simulation only.",
+    "evidence_pages": [
+      8,
+      65,
+      67,
+      104
+    ]
+  },
+  "2024-wind-turbine-prediction": {
+    "research_topics": [
+      "Floating offshore wind",
+      "Installation",
+      "Motion prediction"
+    ],
+    "research_problem": "Can recent motion measurements predict extreme relative motions during installation of a floating wind turbine?",
+    "method": "A neural network uses means and low-order central moments from a preceding interval to predict displacement and velocity extremes at the mating points.",
+    "contributions": [
+      "The four predictions achieved coefficients of determination between 0.90 and 0.95 on held-out simulations."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation"
+      ],
+      "summary": "The 1,260 simulated cases were split into 1,200 training and 60 test cases. The first 21 minutes of each case supplied inputs for predicting extremes over the final 9 minutes."
+    },
+    "scope": "The data represent a simulated mating operation between a lifted assembly and a moored spar. Field performance remains untested.",
+    "evidence_pages": [
+      1,
+      4,
+      7,
+      8
+    ]
+  },
+  "2025-high-fidelity-modeling": {
+    "research_topics": [
+      "Autonomous sailboats",
+      "Multibody dynamics",
+      "Wing sails"
+    ],
+    "research_problem": "How can a dynamic model represent the coupled motion of a wing sail, hull, keel and rudder in waves?",
+    "method": "A six-degree-of-freedom model combines hydrodynamic coefficients for the hull with loads integrated over discretised foil surfaces.",
+    "contributions": [
+      "Simulated sail and rudder forces and moments agreed closely with theoretical predictions for the tested angles.",
+      "The wave cases isolated the effects of first- and second-order loads on hull motion."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation",
+        "analytical"
+      ],
+      "summary": "The authors compared numerical results with static force calculations and simulated hull responses in three irregular-wave loading cases."
+    },
+    "scope": "The study evaluates the model for a 3.2 m platform under selected conditions. It does not evaluate closed-loop control at sea.",
+    "evidence_pages": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  "2025-multi-usv-monitoring": {
+    "research_topics": [
+      "Unmanned surface vehicles",
+      "Cooperative coverage",
+      "Water monitoring"
+    ],
+    "research_problem": "How can several unmanned surface vehicles (USVs) coordinate coverage as a monitoring area expands?",
+    "method": "Neighbouring USVs share coverage maps and vehicle states. Each selects a target using a reward function and adjusts its motion through potential-field interactions.",
+    "contributions": [
+      "Five simulated USVs reached the 99% coverage threshold in an expanding region.",
+      "Larger fleets completed the simulated monitoring task sooner."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation",
+        "benchmark"
+      ],
+      "summary": "MATLAB simulations compared fleet sizes with limited communication and sensing ranges."
+    },
+    "scope": "The trials used an idealised expanding rectangular map. The reported coverage refers to simulated vehicle tracks.",
+    "evidence_pages": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  "2025-sea-state-estimation": {
+    "research_topics": [
+      "Sea-state estimation",
+      "Wavelets",
+      "Ship motions"
+    ],
+    "research_problem": "How can a ship estimate changing directional wave spectra when a fixed time window spans more than one sea state?",
+    "method": "Continuous wavelet analysis and change-point detection divide ship motion records into locally stationary intervals. Sparse regression then reconstructs directional spectra.",
+    "contributions": [
+      "Adaptive segmentation reduced integrated mean squared error relative to a fixed 30-minute window and resolved spectral peaks that fixed windows blurred."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation"
+      ],
+      "summary": "The authors simulated 40 sea-state conditions for a 55 m cargo ship, using synthetic wave spectra and calculated vessel response functions."
+    },
+    "scope": "The simulations assumed known response functions. Field measurements would be needed to assess sensitivity to modelling errors.",
+    "evidence_pages": [
+      2,
+      7,
+      10,
+      11
+    ]
+  },
+  "2026-coverage-path-planning": {
+    "research_topics": [
+      "Autonomous sailboats",
+      "Coverage path planning",
+      "Monte Carlo tree search",
+      "Time-varying wind and currents"
+    ],
+    "research_problem": "How can a sailboat cover a region when changing winds and currents make some directions temporarily infeasible?",
+    "method": "Forecast-aware Monte Carlo tree search generates the route one heading at a time from 16 possible directions. Geometric constraints on the covered region discourage fragmentation and backtracking.",
+    "contributions": [
+      "A fixed boustrophedon sweep can stall when its next leg becomes infeasible.",
+      "Across eight scenarios with currents, mean coverage time was 3,330.0 s for the fixed sweep, 2,561.2 s for planning from current conditions and 2,330.7 s with one-step forecasts."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation"
+      ],
+      "summary": "The authors compared the fixed sweep baseline with both adaptive planners on a simulated 10 × 10 grid under spatially and temporally varying wind and currents."
+    },
+    "scope": "The study covers a single simulated sailboat. Faster coverage can involve longer routes and more revisits.",
+    "evidence_pages": [
+      3,
+      7,
+      8,
+      12
+    ]
+  },
+  "2026-sailing-forward-review": {
+    "research_topics": [
+      "Autonomous sailboats",
+      "Competitive sailing",
+      "Technology transfer",
+      "Weather routing"
+    ],
+    "research_problem": "Which methods can transfer between competitive sailing and autonomous sailing, and what limits their use?",
+    "method": "The review applies five criteria to work on component performance, vessel modelling, motion control and weather routing.",
+    "contributions": [
+      "Transfer depends on compatibility between design objectives and on how performance changes with scale.",
+      "The review identifies adjustable model fidelity and the transfer of human sailing skills as areas for joint research."
+    ],
+    "validation": {
+      "types": [
+        "literature_review"
+      ],
+      "summary": "The authors synthesise journal articles, conference papers and selected records from competitive sailing."
+    },
+    "scope": "Uneven indexing and restricted access to racing data limit how comprehensively the review covers both fields.",
+    "evidence_pages": [
+      1,
+      2,
+      7,
+      17
+    ]
+  }
+}

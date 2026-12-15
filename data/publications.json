@@ -1,0 +1,518 @@
+[
+  {
+    "id": "2026-coverage-path-planning",
+    "type": "preprint",
+    "title": "Coverage Path Planning for Autonomous Sailboats in Inhomogeneous and Time-Varying Oceans: A Spatiotemporal Optimization Approach",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Yang An",
+      "Zhikang Ge",
+      "Taiyu Zhang",
+      "Jean-Baptiste RG Souppez",
+      "Gaofei Xu",
+      "Zhengru Ren"
+    ],
+    "url": "https://anyang.space/publication/2026-coverage-path-planning/",
+    "pdf_url": "https://anyang.space/files/ARXIV-2026-1.pdf",
+    "graphical_abstract": "https://anyang.space/images/graphical-abstracts/2026-coverage-path-planning.webp",
+    "summary": {
+      "zh": "无人帆船航速的方向依赖性与风流场的时空变化可能使传统往复扫掠路径局部不可行。所提时空规划方法结合已覆盖区域的形态约束与气象预报，逐步选择航向并生成覆盖路径。仿真结果表明，该方法较往复扫掠基线提高了覆盖效率与路径可行性。",
+      "en": "Direction-dependent sailing speeds and spatiotemporal variations in wind and currents can render segments of a fixed sweep infeasible. A spatiotemporal planner selects successive headings using weather forecasts and geometric constraints on the covered region. In simulations, it improved coverage efficiency and path feasibility over boustrophedon sweeps."
+    },
+    "doi": "10.48550/arXiv.2602.15901",
+    "publisher_url": "https://doi.org/10.48550/arXiv.2602.15901",
+    "arxiv": "2602.15901",
+    "research_topics": [
+      "Autonomous sailboats",
+      "Coverage path planning",
+      "Monte Carlo tree search",
+      "Time-varying wind and currents"
+    ],
+    "research_problem": "How can a sailboat cover a region when changing winds and currents make some directions temporarily infeasible?",
+    "method": "Forecast-aware Monte Carlo tree search generates the route one heading at a time from 16 possible directions. Geometric constraints on the covered region discourage fragmentation and backtracking.",
+    "contributions": [
+      "A fixed boustrophedon sweep can stall when its next leg becomes infeasible.",
+      "Across eight scenarios with currents, mean coverage time was 3,330.0 s for the fixed sweep, 2,561.2 s for planning from current conditions and 2,330.7 s with one-step forecasts."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation"
+      ],
+      "summary": "The authors compared the fixed sweep baseline with both adaptive planners on a simulated 10 × 10 grid under spatially and temporally varying wind and currents."
+    },
+    "scope": "The study covers a single simulated sailboat. Faster coverage can involve longer routes and more revisits.",
+    "evidence_pages": [
+      3,
+      7,
+      8,
+      12
+    ]
+  },
+  {
+    "id": "2026-sailing-forward-review",
+    "type": "journal_article",
+    "title": "Sailing forward: A review of contrasts and synergies between racing and robotic sailing",
+    "year": 2026,
+    "venue": "Journal of Ocean Engineering and Science",
+    "authors": [
+      "Yang An",
+      "Jean-Baptiste RG Souppez",
+      "Zhikang Ge",
+      "Bo Peng",
+      "Mengwei Zhang",
+      "Gaofei Xu",
+      "Zhengru Ren"
+    ],
+    "url": "https://anyang.space/publication/2026-sailing-forward-review/",
+    "pdf_url": "https://anyang.space/files/JOES-2026-1.pdf",
+    "graphical_abstract": "https://anyang.space/images/graphical-abstracts/2026-sailing-forward-review.webp",
+    "summary": {
+      "zh": "从部件性能评估、整船建模、运动控制与气象航路规划四个层面，系统比较竞技帆船与机器人帆船的技术体系。基于技术成熟度、迁移潜力等五项指标，评估两领域间技术迁移的方向与制约因素。",
+      "en": "This review compares racing and robotic sailing across component performance assessment, vessel modelling, motion control and weather routing. A five-criterion framework assesses which methods can transfer between the two fields, which field stands to benefit and what limits adoption."
+    },
+    "doi": "10.1016/j.joes.2026.03.008",
+    "publisher_url": "https://doi.org/10.1016/j.joes.2026.03.008",
+    "research_topics": [
+      "Autonomous sailboats",
+      "Competitive sailing",
+      "Technology transfer",
+      "Weather routing"
+    ],
+    "research_problem": "Which methods can transfer between competitive sailing and autonomous sailing, and what limits their use?",
+    "method": "The review applies five criteria to work on component performance, vessel modelling, motion control and weather routing.",
+    "contributions": [
+      "Transfer depends on compatibility between design objectives and on how performance changes with scale.",
+      "The review identifies adjustable model fidelity and the transfer of human sailing skills as areas for joint research."
+    ],
+    "validation": {
+      "types": [
+        "literature_review"
+      ],
+      "summary": "The authors synthesise journal articles, conference papers and selected records from competitive sailing."
+    },
+    "scope": "Uneven indexing and restricted access to racing data limit how comprehensively the review covers both fields.",
+    "evidence_pages": [
+      1,
+      2,
+      7,
+      17
+    ]
+  },
+  {
+    "id": "2025-sea-state-estimation",
+    "type": "journal_article",
+    "title": "Estimating semi-stationary sea states through wavelet-based adaptive segmentation of ship motions",
+    "year": 2026,
+    "venue": "Ocean Engineering",
+    "authors": [
+      "Taiyu Zhang",
+      "Can Ma",
+      "Yang An",
+      "Zhengru Ren"
+    ],
+    "url": "https://anyang.space/publication/2025-sea-state-estimation/",
+    "pdf_url": "https://anyang.space/files/OE-2026-1.pdf",
+    "graphical_abstract": "https://anyang.space/images/graphical-abstracts/2025-sea-state-estimation.webp",
+    "summary": {
+      "zh": "固定时间窗内的平稳性假设会使时变海况下的船舶响应谱估计产生偏差。基于小波分析识别海况转折点，在相对平稳的区间内分别反演方向波谱。动力定位仿真表明，自适应分段较固定时间窗能更稳健地跟踪海况演化。",
+      "en": "Assuming stationarity over fixed time windows can bias ship response spectra in evolving seas. Wavelet analysis identifies transitions in ship motions, allowing directional wave spectra to be estimated over locally stationary intervals. In dynamic positioning simulations, adaptive segmentation tracked sea state evolution more reliably than fixed windows."
+    },
+    "doi": "10.1016/j.oceaneng.2025.124030",
+    "publisher_url": "https://doi.org/10.1016/j.oceaneng.2025.124030",
+    "research_topics": [
+      "Sea-state estimation",
+      "Wavelets",
+      "Ship motions"
+    ],
+    "research_problem": "How can a ship estimate changing directional wave spectra when a fixed time window spans more than one sea state?",
+    "method": "Continuous wavelet analysis and change-point detection divide ship motion records into locally stationary intervals. Sparse regression then reconstructs directional spectra.",
+    "contributions": [
+      "Adaptive segmentation reduced integrated mean squared error relative to a fixed 30-minute window and resolved spectral peaks that fixed windows blurred."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation"
+      ],
+      "summary": "The authors simulated 40 sea-state conditions for a 55 m cargo ship, using synthetic wave spectra and calculated vessel response functions."
+    },
+    "scope": "The simulations assumed known response functions. Field measurements would be needed to assess sensitivity to modelling errors.",
+    "evidence_pages": [
+      2,
+      7,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "2023-bayesian-optimization-sailing",
+    "type": "journal_article",
+    "title": "Optimising General Configuration of Wing-Sailed Autonomous Sailing Monohulls Using Bayesian Optimisation and Knowledge Transfer",
+    "year": 2023,
+    "venue": "Journal of Marine Science and Engineering",
+    "authors": [
+      "Yang An",
+      "Feng Hu",
+      "Kuo Chen",
+      "Jiancheng Yu"
+    ],
+    "url": "https://anyang.space/publication/2023-bayesian-optimization-sailing/",
+    "pdf_url": "https://anyang.space/files/JMSE-2023-1.pdf",
+    "graphical_abstract": "https://anyang.space/images/graphical-abstracts/2023-bayesian-optimization-sailing.webp",
+    "summary": {
+      "zh": "将贝叶斯优化与知识迁移相结合，利用既有计算流体力学（CFD）数据降低翼帆无人帆船总体设计的采样成本。在横倾角不超过 26° 的约束下，优化后的 Seagull 帆装提高了迎风与顺风航速。",
+      "en": "A Bayesian optimisation framework transfers information from previous CFD simulations to reduce the sampling cost of wing-sailed monohull design. With heel limited to 26°, the optimised sail plan for Seagull increased predicted speeds both upwind and downwind."
+    },
+    "doi": "10.3390/jmse11040703",
+    "publisher_url": "https://doi.org/10.3390/jmse11040703",
+    "research_topics": [
+      "Autonomous sailboats",
+      "Bayesian optimisation",
+      "Knowledge transfer",
+      "Wing sails"
+    ],
+    "research_problem": "How can designers size a wing sail when each performance evaluation requires a costly fluid dynamics simulation?",
+    "method": "Bayesian optimisation transfers information between related sailing conditions to reuse computational fluid dynamics (CFD) evaluations.",
+    "contributions": [
+      "Knowledge transfer accelerated early convergence.",
+      "For the first Pareto design in Table 3, predicted downwind speed rose from 0.81 to 1.67 m/s and upwind speed from 1.36 to 1.98 m/s."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation",
+        "benchmark"
+      ],
+      "summary": "Simulations compared optimisation with and without knowledge transfer and evaluated alternative wing sails against the original Seagull design."
+    },
+    "scope": "The reported speed gains are predictions from a three-degree-of-freedom model. They have not been measured on the redesigned vessel.",
+    "evidence_pages": [
+      1,
+      13,
+      16
+    ]
+  },
+  {
+    "id": "2022-vpp-development",
+    "type": "journal_article",
+    "title": "Towards a general design evaluation tool: The development and validation of a VPP for autonomous sailing monohulls",
+    "year": 2022,
+    "venue": "Applied Ocean Research",
+    "authors": [
+      "Yang An",
+      "Jiancheng Yu",
+      "Feng Hu",
+      "Zhenyu Wang"
+    ],
+    "url": "https://anyang.space/publication/2022-vpp-development/",
+    "pdf_url": "https://anyang.space/files/APOR-2022-1.pdf",
+    "graphical_abstract": "https://anyang.space/images/graphical-abstracts/2022-vpp-development.webp",
+    "summary": {
+      "zh": "针对非常规无人单体帆船，构建无需航速先验估计的速度预报程序（VPP）。增强遗传算法利用相邻风况下解的连续性加速收敛并减小预报波动。数值计算与海试验证了该方法的适用性。",
+      "en": "A velocity prediction program for unconventional autonomous monohulls uses an enhanced genetic algorithm that requires no initial speed estimate. Reusing solutions across neighbouring wind conditions accelerates convergence and reduces fluctuations in predicted speed. Numerical tests and sea trials evaluated the method."
+    },
+    "doi": "10.1016/j.apor.2022.103053",
+    "publisher_url": "https://doi.org/10.1016/j.apor.2022.103053",
+    "research_topics": [
+      "Autonomous sailboats",
+      "Velocity prediction programs",
+      "Design evaluation"
+    ],
+    "research_problem": "How can designers predict the sailing speed of an unconventional autonomous monohull with limited reference data?",
+    "method": "A velocity prediction program (VPP) combines force models with a genetic algorithm that reuses solutions from neighbouring wind conditions.",
+    "contributions": [
+      "Reusing nearby solutions reduced the computational cost of the search.",
+      "Grouped measurements from the Seagull prototype broadly followed predicted speed trends."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation",
+        "sea_trial"
+      ],
+      "summary": "The study compared numerical solvers and checked speed predictions against directional sailing trials in Qingdao in October 2019."
+    },
+    "scope": "The trials covered one prototype in light winds. Speed overprediction increased with wind speed, and the model omitted wind gradients and added wave resistance.",
+    "evidence_pages": [
+      1,
+      11,
+      12
+    ]
+  },
+  {
+    "id": "2021-sailboat-design-review",
+    "type": "journal_article",
+    "title": "Autonomous sailboat design: A review from the performance perspective",
+    "year": 2021,
+    "venue": "Ocean Engineering",
+    "authors": [
+      "Yang An",
+      "Jiancheng Yu",
+      "Jin Zhang"
+    ],
+    "url": "https://anyang.space/publication/2021-sailboat-design-review/",
+    "pdf_url": "https://anyang.space/files/OE-2021-1.pdf",
+    "graphical_abstract": "https://anyang.space/images/graphical-abstracts/2021-sailboat-design-review.webp",
+    "summary": {
+      "zh": "围绕结构耐久性、能源自持能力、抗倾覆能力与航速，评述无人帆船面向长期海洋观测的设计方法。统计分析揭示了航速与抗倾覆能力之间的权衡，以及现有设计对不同观测任务需求考虑不足的问题。",
+      "en": "This review examines how autonomous sailboats designed for long-term ocean observation balance structural durability, energy autonomy, capsize resistance and speed. A statistical analysis highlights the trade-off between speed and capsize resistance and the limited role of mission requirements in existing designs."
+    },
+    "doi": "10.1016/j.oceaneng.2021.109753",
+    "publisher_url": "https://doi.org/10.1016/j.oceaneng.2021.109753",
+    "research_topics": [
+      "Autonomous sailboats",
+      "Vessel design",
+      "Mission performance"
+    ],
+    "research_problem": "Which design choices affect the ability of autonomous sailboats to carry out marine science missions?",
+    "method": "The review compares published designs and mission records across structural durability, energy autonomy, capsize resistance and sailing speed.",
+    "contributions": [
+      "The spread of dimensionless design ratios illustrates the limits of scaling an existing platform to a new mission.",
+      "The review identifies simulation and multidisciplinary optimisation as ways to evaluate trade-offs early in design."
+    ],
+    "validation": {
+      "types": [
+        "literature_review"
+      ],
+      "summary": "The evidence combines published mission reports with a statistical comparison of existing hull and rig configurations."
+    },
+    "scope": "The findings describe design trends across a heterogeneous fleet. They do not predict the performance of a particular new vessel.",
+    "evidence_pages": [
+      1,
+      9,
+      13
+    ]
+  },
+  {
+    "id": "2025-high-fidelity-modeling",
+    "type": "conference_paper",
+    "title": "High-fidelity process plant modeling of an unmanned sailboat with a wing sail based on multi-body dynamics",
+    "year": 2025,
+    "venue": "IFAC Conference on Control Applications in Marine Systems, Robotics, and Vehicles",
+    "authors": [
+      "Bo Peng",
+      "Yang An",
+      "Mengwei Zhang",
+      "Zhengru Ren"
+    ],
+    "url": "https://anyang.space/publication/2025-high-fidelity-modeling/",
+    "pdf_url": "https://anyang.space/files/IFAC-CAMS-2025-1.pdf",
+    "graphical_abstract": "https://anyang.space/images/graphical-abstracts/2025-high-fidelity-modeling.webp",
+    "summary": {
+      "zh": "建立翼帆无人帆船六自由度多体动力学模型，耦合帆、舵、龙骨与船体的运动及载荷。模型采用势流理论计算船体波浪响应，结合 CFD 升阻力系数估算翼面载荷。静力与波浪激励响应分析验证了模型的物理一致性。",
+      "en": "A six-degree-of-freedom multibody model couples the wing sail, rudder, keel and hull of an autonomous sailboat. It combines potential-flow predictions of hull response with CFD-derived lift and drag coefficients for the foils. Static and wave-excitation tests confirmed physically consistent responses."
+    },
+    "doi": "10.1016/j.ifacol.2025.11.687",
+    "publisher_url": "https://doi.org/10.1016/j.ifacol.2025.11.687",
+    "research_topics": [
+      "Autonomous sailboats",
+      "Multibody dynamics",
+      "Wing sails"
+    ],
+    "research_problem": "How can a dynamic model represent the coupled motion of a wing sail, hull, keel and rudder in waves?",
+    "method": "A six-degree-of-freedom model combines hydrodynamic coefficients for the hull with loads integrated over discretised foil surfaces.",
+    "contributions": [
+      "Simulated sail and rudder forces and moments agreed closely with theoretical predictions for the tested angles.",
+      "The wave cases isolated the effects of first- and second-order loads on hull motion."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation",
+        "analytical"
+      ],
+      "summary": "The authors compared numerical results with static force calculations and simulated hull responses in three irregular-wave loading cases."
+    },
+    "scope": "The study evaluates the model for a 3.2 m platform under selected conditions. It does not evaluate closed-loop control at sea.",
+    "evidence_pages": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "id": "2025-multi-usv-monitoring",
+    "type": "conference_paper",
+    "title": "A coordinate coverage water area monitoring scheme for multiple unmanned surface vehicles in dynamic environments",
+    "year": 2025,
+    "venue": "IEEE International Conference on Unmanned Systems (ICUS)",
+    "authors": [
+      "Mengwei Zhang",
+      "Zhengru Ren",
+      "Yuqing He",
+      "Decai Li",
+      "Liying Yang",
+      "Yang An"
+    ],
+    "url": "https://anyang.space/publication/2025-multi-usv-monitoring/",
+    "pdf_url": "https://anyang.space/files/IEEE-ICUS-2025-1.pdf",
+    "graphical_abstract": "https://anyang.space/images/graphical-abstracts/2025-multi-usv-monitoring.webp",
+    "summary": {
+      "zh": "针对水体污染扩散过程中的协同监测，多艘无人艇实时共享覆盖地图与运动状态，在运动学约束下规划航速和航向。艇间分离机制用于降低碰撞风险与重复覆盖率。仿真表明，增加艇数可缩短全域覆盖时间。",
+      "en": "To monitor spreading pollutants, unmanned surface vessels share coverage maps and motion states in real time. Each vessel plans its speed and heading subject to kinematic constraints, with a separation rule to limit collisions and repeated coverage. In simulations, larger fleets completed coverage sooner."
+    },
+    "doi": "10.1109/ICUS66297.2025.11295601",
+    "publisher_url": "https://doi.org/10.1109/ICUS66297.2025.11295601",
+    "research_topics": [
+      "Unmanned surface vehicles",
+      "Cooperative coverage",
+      "Water monitoring"
+    ],
+    "research_problem": "How can several unmanned surface vehicles (USVs) coordinate coverage as a monitoring area expands?",
+    "method": "Neighbouring USVs share coverage maps and vehicle states. Each selects a target using a reward function and adjusts its motion through potential-field interactions.",
+    "contributions": [
+      "Five simulated USVs reached the 99% coverage threshold in an expanding region.",
+      "Larger fleets completed the simulated monitoring task sooner."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation",
+        "benchmark"
+      ],
+      "summary": "MATLAB simulations compared fleet sizes with limited communication and sensing ranges."
+    },
+    "scope": "The trials used an idealised expanding rectangular map. The reported coverage refers to simulated vehicle tracks.",
+    "evidence_pages": [
+      1,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "id": "2024-wind-turbine-prediction",
+    "type": "conference_paper",
+    "title": "Relative Motion Prediction for Integrated Floating Offshore Wind Turbine Installation Scheme Based on Data-Driven",
+    "year": 2024,
+    "venue": "International Conference on Ocean, Offshore and Arctic Engineering (OMAE)",
+    "authors": [
+      "Can Ma",
+      "Taiyu Zhang",
+      "Zongyuan Yang",
+      "Yang An",
+      "Xiang Yuan Zheng",
+      "Zhengru Ren"
+    ],
+    "url": "https://anyang.space/publication/2024-wind-turbine-prediction/",
+    "pdf_url": "https://anyang.space/files/ASME-OMAE-2024-1.pdf",
+    "graphical_abstract": "https://anyang.space/images/graphical-abstracts/2024-wind-turbine-prediction.webp",
+    "summary": {
+      "zh": "基于多海况安装仿真数据，采用反向传播神经网络预测风机预组装件与浮式基础对接时的相对运动。以前一时段的均值和低阶中心矩为输入，对接点相对位移和速度极值的预测决定系数（R²）最高约为 0.95。",
+      "en": "A neural network trained on installation simulations predicts extreme relative displacements and velocities at the mating points of a wind turbine assembly and its floating foundation. Using means and low-order central moments from the preceding interval, the model achieved R² values of up to approximately 0.95."
+    },
+    "doi": "10.1115/OMAE2024-124558",
+    "publisher_url": "https://doi.org/10.1115/OMAE2024-124558",
+    "research_topics": [
+      "Floating offshore wind",
+      "Installation",
+      "Motion prediction"
+    ],
+    "research_problem": "Can recent motion measurements predict extreme relative motions during installation of a floating wind turbine?",
+    "method": "A neural network uses means and low-order central moments from a preceding interval to predict displacement and velocity extremes at the mating points.",
+    "contributions": [
+      "The four predictions achieved coefficients of determination between 0.90 and 0.95 on held-out simulations."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation"
+      ],
+      "summary": "The 1,260 simulated cases were split into 1,200 training and 60 test cases. The first 21 minutes of each case supplied inputs for predicting extremes over the final 9 minutes."
+    },
+    "scope": "The data represent a simulated mating operation between a lifted assembly and a moored spar. Field performance remains untested.",
+    "evidence_pages": [
+      1,
+      4,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "2017-auv-path-planning",
+    "type": "conference_paper",
+    "title": "Path Planning for Multipoint Seabed Survey Mission Using Autonomous Underwater Vehicle",
+    "year": 2017,
+    "venue": "OCEANS 2017 - Anchorage",
+    "authors": [
+      "Yang An",
+      "Gaofei Xu",
+      "Chunhui Xu",
+      "Hongyu Zhao",
+      "Jian Liu"
+    ],
+    "url": "https://anyang.space/publication/2017-auv-path-planning/",
+    "pdf_url": "https://anyang.space/files/IEEE-OCEANS-2017-1.pdf",
+    "graphical_abstract": "https://anyang.space/images/graphical-abstracts/2017-auv-path-planning.webp",
+    "summary": {
+      "zh": "将大范围海底多点复测的航次规划分解为支撑船锚位选择与自主水下航行器（AUV）路径优化两个阶段。采用迭代 K-means 聚类确定锚位，再以蚁群算法优化邻近测点的访问顺序。仿真验证了该方法在多 AUV 部署中的可行性。",
+      "en": "A two-stage method plans autonomous underwater vehicle (AUV) missions to revisit dispersed seabed targets. Iterative K-means clustering selects support vessel anchoring sites, and an ant colony algorithm determines the order in which nearby targets are visited. Simulations demonstrated feasibility for multi-AUV deployments."
+    },
+    "publisher_url": "https://ieeexplore.ieee.org/document/8232284",
+    "code_url": "https://github.com/anyang1991/multipoint-seabed-survey",
+    "research_topics": [
+      "Autonomous underwater vehicles",
+      "Seabed surveys",
+      "Mission planning"
+    ],
+    "research_problem": "How can a support vessel deploy autonomous underwater vehicles (AUVs) to revisit dispersed seabed targets within endurance and capacity limits?",
+    "method": "Iterative K-means clustering selects anchoring sites. An ant colony algorithm then orders visits to nearby targets.",
+    "contributions": [
+      "The two-stage planner found feasible routes for single- and multi-AUV missions in the simulated survey area."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation"
+      ],
+      "summary": "The simulation used synthetic target locations, a vehicle speed of 1 knot and a 40-hour endurance limit."
+    },
+    "scope": "The greedy decomposition assumes that the support vessel waits at each anchoring site and does not guarantee a globally optimal route.",
+    "evidence_pages": [
+      1,
+      2,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "2023-phd-thesis",
+    "type": "doctoral_dissertation",
+    "title": "Research on Design and Optimization Methods for the Speed Performance of Autonomous Sailboats (面向航速最优的无人帆船设计与优化方法研究)",
+    "year": 2023,
+    "venue": "Chinese Doctoral Dissertations Full-text Database",
+    "authors": [
+      "Yang An"
+    ],
+    "url": "https://anyang.space/publication/2023-phd-thesis/",
+    "pdf_url": "https://anyang.space/files/PhD-Dissertation.pdf",
+    "graphical_abstract": "https://anyang.space/images/graphical-abstracts/2023-phd-thesis.webp",
+    "summary": {
+      "zh": "博士论文研究抗倾覆约束下无人帆船的航速优化。建立基于 CFD 的航速预报方法，结合贝叶斯优化与知识迁移匹配帆、船体与龙骨的尺寸，并通过仿真评估被动水翼展弦比对稳性、阻力与航速的影响。",
+      "en": "This dissertation investigates how to improve autonomous sailboat speed under constraints on capsize resistance. It combines CFD-based velocity prediction with Bayesian optimisation and knowledge transfer to size the sail, hull and keel. Simulations quantify how passive hydrofoil aspect ratio affects stability, drag and speed."
+    },
+    "institution": "University of Chinese Academy of Sciences",
+    "research_topics": [
+      "Autonomous sailboats",
+      "Velocity prediction programs",
+      "Design optimisation",
+      "Hydrofoils"
+    ],
+    "research_problem": "How can an autonomous sailboat gain speed while retaining sufficient resistance to capsize?",
+    "method": "The dissertation combines CFD-based velocity prediction, Bayesian optimisation with knowledge transfer and a study of passive stabilising hydrofoils.",
+    "contributions": [
+      "The velocity prediction model reproduced the broad speed trends of the Seagull prototype.",
+      "Simulations quantified how changing the configuration and hydrofoil aspect ratio affected speed and stability."
+    ],
+    "validation": {
+      "types": [
+        "numerical_simulation",
+        "sea_trial",
+        "benchmark"
+      ],
+      "summary": "The original prototype underwent trials in Qingdao in 2019. The dissertation compares its measured speeds with model predictions and evaluates design changes numerically."
+    },
+    "scope": "The sea trial tested the speed model on the original boat in light winds. The optimised configuration was evaluated in simulation only.",
+    "evidence_pages": [
+      8,
+      65,
+      67,
+      104
+    ]
+  }
+]

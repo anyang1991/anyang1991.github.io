@@ -11,6 +11,13 @@
   <link rel="stylesheet" href="/assets/css/mobile.css?v=20261101-buttons-v1" media="screen and (max-width: 1024px)" />
   <link rel="stylesheet" href="/assets/css/vpp-disclosure.css?v=20261101-buttons-v1" />
   <link rel="stylesheet" href="/assets/css/refine.css?v=20261212" />
+  <!-- research metadata -->
+  <link rel="canonical" href="https://anyang.space/" />
+  <link rel="describedby" type="text/plain" href="https://anyang.space/llms.txt" />
+  <link rel="describedby" type="application/json" href="https://anyang.space/data/profile.json" />
+  <link rel="index" href="https://anyang.space/agent/" title="Research index" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": {"@type": "Person", "@id": "https://anyang.space/#person", "name": "Yang An", "givenName": "Yang", "familyName": "An", "alternateName": ["安洋", "Y. An"], "url": "https://anyang.space/", "sameAs": ["https://scholar.google.com/citations?user=1vLLs6wAAAAJ&hl=en", "https://orcid.org/0000-0001-8838-3197", "https://www.researchgate.net/profile/Yang-An-12", "https://github.com/anyang1991"], "jobTitle": "Engineer", "worksFor": {"@type": "Organization", "name": "Institute of Deep-sea Science and Engineering, Chinese Academy of Sciences"}, "knowsAbout": ["Autonomous Sailboats", "Marine Robotics", "Simulation-Based Optimization", "Adaptive Path Planning", "Learning-Based Control"]}}</script>
+  <!-- /research metadata -->
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -125,11 +132,11 @@
 
         <div class="stat-strip reveal">
           <div class="stat"><strong>11</strong><span>Publications</span></div>
-          <div class="stat"><strong id="stat-cites">113</strong><span>Citations</span></div>
+          <div class="stat"><strong id="stat-cites">141</strong><span>Citations</span></div>
           <div class="stat"><strong id="stat-h">4</strong><span>H-index</span></div>
-          <div class="stat"><strong id="stat-i10">3</strong><span>i10-index</span></div>
+          <div class="stat"><strong id="stat-i10">4</strong><span>i10-index</span></div>
         </div>
-        <p class="stats-note" id="stats-note">Google Scholar</p>
+        <p class="stats-note" id="stats-note">Scholar metrics updated · 2026-12-15</p>
         <div class="timeline-chart">
           <p class="chart-title"><span>论文引用 · Cited by</span><span>Google Scholar</span></p>
           <div class="chart-bars" id="pub-chart"></div>
@@ -213,7 +220,7 @@
         chart.append(col);
       }
     }
-    // Scholar 指标: assets/data/scholar.json 由 GitHub Actions 每日拉取更新
+    // 静态统计和图表共用 assets/data/scholar.json
     (function () {
       fetch("/assets/data/scholar.json", { cache: "no-cache" })
         .then(function (r) { return r.ok ? r.json() : null; })

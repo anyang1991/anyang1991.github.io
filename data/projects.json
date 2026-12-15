@@ -1,0 +1,55 @@
+[
+  {
+    "start_year": 2027,
+    "end_year": 2029,
+    "source": "https://anyang.space/projects/",
+    "zh": {
+      "title": "海洋观测无人帆船关键技术研发",
+      "role": "项目负责人",
+      "program": "横向",
+      "client": "东开国际投资控股（深圳）有限公司",
+      "funding": "150 万元"
+    },
+    "en": {
+      "title": "Development of Key Technologies for Autonomous Sailboats in Ocean Observation",
+      "role": "Principal Investigator (PI)",
+      "program": "Industry-sponsored research",
+      "client": "Dongkai International Investment Holdings (Shenzhen) Co., Ltd.",
+      "funding": "RMB 1,500,000"
+    }
+  },
+  {
+    "start_year": 2023,
+    "end_year": 2025,
+    "source": "https://anyang.space/projects/",
+    "zh": {
+      "title": "实船数据驱动的软帆帆船建模与控制",
+      "role": "项目负责人",
+      "program": "深圳市高等院校稳定支持计划面上项目（WDZC20231128135104001）",
+      "funding": "10 万元"
+    },
+    "en": {
+      "title": "Full-scale Data-driven Modeling and Control of Soft-sail Sailboats",
+      "role": "Principal Investigator (PI)",
+      "program": "Shenzhen Municipal Higher Education Stable Support Program (General Project) (WDZC20231128135104001)",
+      "funding": "RMB 100,000"
+    }
+  },
+  {
+    "start_year": 2018,
+    "end_year": 2020,
+    "source": "https://anyang.space/projects/",
+    "zh": {
+      "title": "新型水翼无人帆船",
+      "role": "项目负责人",
+      "program": "某专项科研项目",
+      "funding": "100 万元"
+    },
+    "en": {
+      "title": "Novel Hydrofoil-based Autonomous Sailboat",
+      "role": "Principal Investigator (PI)",
+      "program": "Research Project under a Special Program",
+      "funding": "RMB 1,000,000"
+    }
+  }
+]

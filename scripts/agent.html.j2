@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yang An (安洋) · Research index</title>
+  <meta name="description" content="Yang An’s research profile, publication evidence, project roles and open-source software. Includes original PDF page references and machine-readable data.">
+  <link rel="canonical" href="{{ base }}agent/">
+  <link rel="describedby" type="text/plain" href="{{ base }}llms.txt">
+  {% for name in ['profile', 'publications', 'projects', 'software'] %}
+  <link rel="describedby" type="application/json" href="{{ base }}data/{{ name }}.json">
+  {% endfor %}
+  <style>
+    :root { color-scheme: dark; font: 100%/1.65 system-ui, sans-serif; background: #081822; color: #d3e2e8 }
+    body { max-width: 48rem; margin: auto; padding: 3rem clamp(1.2rem, 5vw, 3rem); overflow-wrap: anywhere }
+    h1, h2, h3 { line-height: 1.25; color: #f1f8fa; text-wrap: balance }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); margin: .4em 0 }
+    h2 { margin: 2em 0 .4em }
+    h3 { margin: .5em 0; font-size: 1.2rem }
+    a { color: #7adecf; text-underline-offset: .2em }
+    a:hover, a:focus-visible { color: white }
+    p, ul { margin: .6em 0 }
+    ul { padding-left: 1.3em }
+    article { border-top: 1px solid #28434f; margin-top: 1.4em; padding-top: 1.4em }
+    small, nav { font: .9rem/1.8 ui-monospace, monospace; color: #adc1ce }
+    nav { display: flex; flex-wrap: wrap; gap: .3em 1.5em }
+    dt { color: #f1f8fa; font-weight: 600 }
+    dd { margin: 0 0 .6em }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="../">← anyang.space</a>
+    <h1>{{ profile.name }} <span lang="zh-CN">{{ profile.name_zh }}</span></h1>
+    <p>{{ profile.position }} · {{ profile.affiliation }}</p>
+    <p lang="zh-CN">{{ profile.bio.zh }}</p>
+    <p>{{ profile.research_interests | map(attribute="en") | join(" · ") }}</p>
+    <nav aria-label="Profile">
+      {% for name, url in profile.profiles.items() %}
+      <a href="{{ url }}">{{ name }}</a>
+      {% endfor %}
+      {% for lang, url in profile.cv.items() %}
+      <a href="../{{ url | replace(base, '') }}" hreflang="{{ lang }}">CV ({{ lang }})</a>
+      {% endfor %}
+    </nav>
+  </header>
+  <main>
+    <h2>Machine-readable records</h2>
+    <nav aria-label="Download records">
+      <a href="../llms.txt">llms.txt</a>
+      {% for name in ['profile', 'publications', 'projects', 'software'] %}
+      <a href="../data/{{ name }}.json">{{ name }}.json</a>
+      {% endfor %}
+      <a href="../assets/data/scholar.json">Scholar metrics</a>
+    </nav>
+    <p><small>The dated Scholar snapshot covers the full Scholar profile. The publication list below covers works on this site.</small></p>
+    <nav aria-label="On this page">
+      <a href="#publications">Publications ({{ publications | length }})</a>
+      <a href="#projects">Projects ({{ projects | length }})</a>
+      <a href="#software">Software ({{ software | length }})</a>
+    </nav>
+    <h2 id="publications">Research evidence</h2>
+    <p>Page numbers start at the first page of each PDF. Each record links to the bilingual abstract and the underlying paper.</p>
+    {% for p in publications %}
+    <article id="{{ p.id }}">
+      <small>{{ p.year }} · {{ p.type | replace('_',' ') }} · {{ p.venue }}</small>
+      <h3><a href="../publication/{{ p.id }}/">{{ p.title }}</a></h3>
+      <p>{{ p.authors | join(', ') }}</p>
+      <p lang="zh-CN">{{ p.summary.zh }}</p>
+      <dl>
+        <dt>Research question</dt><dd>{{ p.research_problem }}</dd>
+        <dt>Method</dt><dd>{{ p.method }}</dd>
+        <dt>Findings</dt><dd>{{ p.contributions | join(' ') }}</dd>
+        <dt>Evidence</dt><dd>{{ p.validation.summary }}</dd>
+        <dt>Scope</dt><dd>{{ p.scope }}</dd>
+      </dl>
+      <nav aria-label="Sources for {{ p.title }}">
+        <a href="../{{ p.pdf_url | replace(base, '') }}">PDF</a>
+        {% for page in p.evidence_pages %}
+        <a href="../{{ p.pdf_url | replace(base, '') }}#page={{ page }}">p. {{ page }}</a>
+        {% endfor %}
+        {% if p.publisher_url is defined %}
+        <a href="{{ p.publisher_url }}">{{ p.doi | default('IEEE Xplore') }}</a>
+        {% endif %}
+        {% if p.code_url is defined %}
+        <a href="{{ p.code_url }}">Code</a>
+        {% endif %}
+      </nav>
+    </article>
+    {% endfor %}
+    <h2 id="projects">Research projects</h2>
+    <p>Years indicate scheduled project periods. <a href="../projects/">Project details</a></p>
+    {% for g in projects %}
+    <article>
+      <small>{{ g.start_year }}–{{ g.end_year }} · {{ g.en.role }}</small>
+      <h3>{{ g.en.title }}</h3>
+      <p lang="zh-CN">{{ g.zh.title }} · {{ g.zh.role }}</p>
+      <p>{{ g.en.program }}{% if g.en.client is defined %} · {{ g.en.client }}{% endif %}</p>
+    </article>
+    {% endfor %}
+    <h2 id="software">Open-source software</h2>
+    {% for tool in software %}
+    <article>
+      <h3><a href="{{ tool.repository }}">{{ tool.name }}</a></h3>
+      <p>{{ tool.description.en }}</p>
+      <small>{{ tool.languages | join(' · ') }}</small>
+    </article>
+    {% endfor %}
+  </main>
+</body>
+</html>

@@ -24,8 +24,10 @@ if ! "$PY" scripts/update_scholar.py >> "$LOG" 2>&1; then
 fi
 
 if ! "$GIT" diff --quiet assets/data/scholar.json; then
-  "$GIT" add assets/data/scholar.json
-  "$GIT" commit -q -m "scholar: daily stats update $(date +%F)"
+  "$GIT" diff --quiet HEAD -- index.html publications/index.html || exit 1
+  "$PY" scripts/sync_metrics.py || exit 1
+  "$GIT" commit -q -m "scholar: daily stats update $(date +%F)" \
+    --only -- assets/data/scholar.json index.html publications/index.html || exit 1
   ok=0
   for _ in 1 2 3 4 5; do
     if "$GIT" push -q 2>/dev/null; then ok=1; break; fi
