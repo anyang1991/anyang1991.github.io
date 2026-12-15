@@ -8,9 +8,15 @@
   <link rel="icon" type="image/x-icon" href="/images/favicon.ico?v=20261031-sail-v1" />
   <link rel="icon" type="image/svg+xml" href="/images/favicon.svg?v=20261031-sail-v1" />
   <link rel="stylesheet" href="/assets/css/cyber.css?v=20261103-dolphin-v1" />
-  <link rel="stylesheet" href="/assets/css/mobile.css?v=20261101-buttons-v1" media="screen and (max-width: 1024px)" />
+  <link rel="stylesheet" href="/assets/css/mobile-shell.css?v=20261101-buttons-v1" media="screen and (max-width: 1024px)" />
+  <link rel="stylesheet" href="/assets/css/mobile-content.css?v=20261101-buttons-v1" media="screen and (max-width: 1024px)" />
   <link rel="stylesheet" href="/assets/css/vpp-disclosure.css?v=20261101-buttons-v1" />
-  <link rel="stylesheet" href="/assets/css/refine.css?v=20261212" />
+  <link rel="stylesheet" href="/assets/css/refine.css?v=20261216" />
+  <script defer src="/assets/js/vpp-disclosure.js?v=20261031-vpp-disclosure-v2"></script>
+  <script defer src="/assets/js/imoca-sails.js?v=20261019-roll-v8"></script>
+  <script defer src="/assets/js/home-vpp.js?v=20261031-preview-v3"></script>
+  <script defer src="/assets/js/imoca-water.js?v=20261019-roll-v8"></script>
+  <script defer src="/assets/js/cyber.js?v=20261212"></script>
   <!-- research metadata -->
   <link rel="canonical" href="https://anyang.space/" />
   <link rel="describedby" type="text/plain" href="https://anyang.space/llms.txt" />
@@ -108,9 +114,13 @@
 
     <section class="section" id="about">
       <div class="wrap">
-        <div class="profile-grid reveal">
+        <div class="profile-grid">
           <div class="portrait">
-            <img src="/images/bio.png?v=20261130" alt="Portrait of Yang An" width="1199" height="1312" />
+            <picture>
+              <source type="image/webp" sizes="(max-width: 1024px) 192px, 320px"
+                srcset="/images/bio-384.webp 384w, /images/bio-640.webp 640w, /images/bio-960.webp 960w" />
+              <img src="/images/bio.png?v=20261130" alt="Portrait of Yang An" width="1199" height="1312" decoding="async" fetchpriority="high" />
+            </picture>
           </div>
           <div>
             <p class="page-kicker">01 / Identity</p>
@@ -167,11 +177,6 @@
     </div>
   </footer>
 
-  <script src="/assets/js/imoca-sails.js?v=20261019-roll-v8"></script>
-  <script src="/assets/js/home-vpp.js?v=20261031-preview-v3"></script>
-  <script src="/assets/js/imoca-water.js?v=20261019-roll-v8"></script>
-  <script src="/assets/js/cyber.js?v=20261212"></script>
-  <script src="/assets/js/vpp-disclosure.js?v=20261031-vpp-disclosure-v2"></script>
   <script>
     // 实时海况: Open-Meteo(免费无密钥, 支持跨域), 三亚近海; 失败时保留占位符
     (function () {

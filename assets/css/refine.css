@@ -31,6 +31,9 @@ body::before, .topbar::before, .scan-beam, .noise, .cursor-glow, .aurora, .grid-
 .hero-meta > span::before { content:"/"; color:var(--cyan); margin-right:8px; }
 .hero-wash { background:linear-gradient(90deg,rgba(3,14,25,.75),rgba(3,14,25,.43) 32%,transparent 55%); }
 .hero-visual canvas { opacity:1; }
+@media (prefers-reduced-motion:no-preference) {
+  .profile-grid { animation:brandIn .2s ease-out; }
+}
 .hero-instruments { gap:10px; }
 .hero-polar,.hero-instruments .status-panel {
   background:rgba(5,19,32,.87); border:1px solid rgba(174,209,221,.22);
