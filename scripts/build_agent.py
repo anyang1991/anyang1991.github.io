@@ -3,7 +3,7 @@ from html import escape
 import json
 import re
 import sys
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 
 from bs4 import BeautifulSoup
 from jinja2 import Environment, StrictUndefined
@@ -36,7 +36,7 @@ def soup(path):
 
 
 def link(url):
-    if url.startswith("/") and not (ROOT / url.split("#")[0].lstrip("/")).exists():
+    if url.startswith("/") and not (ROOT / urlsplit(url).path.lstrip("/")).exists():
         raise ValueError(f"Missing site resource {url}")
     return urljoin(BASE, url)
 
