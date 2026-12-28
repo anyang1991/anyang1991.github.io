@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27",
-  "citations": 143,
+  "updated": "2026-12-28",
+  "citations": 145,
   "h_index": 4,
   "i10_index": 4,
   "cites_per_year": {
@@ -9,12 +9,12 @@
     "2023": 17,
     "2024": 21,
     "2025": 27,
-    "2026": 67
+    "2026": 69
   },
   "articles": [
     {
       "title": "Autonomous sailboat design: A review from the performance perspective",
-      "cites": 79,
+      "cites": 80,
       "year": ""
     },
     {
@@ -33,13 +33,13 @@
       "year": ""
     },
     {
-      "title": "Coverage path planning for autonomous sailboats in inhomogeneous and time-varying oceans: A spatiotemporal optimization approach",
+      "title": "Sailing forward: A review of contrasts and synergies between racing and robotic sailing",
       "cites": 3,
       "year": ""
     },
     {
-      "title": "Sailing forward: A review of contrasts and synergies between racing and robotic sailing",
-      "cites": 2,
+      "title": "Coverage path planning for autonomous sailboats in inhomogeneous and time-varying oceans: A spatiotemporal optimization approach",
+      "cites": 3,
       "year": ""
     },
     {
